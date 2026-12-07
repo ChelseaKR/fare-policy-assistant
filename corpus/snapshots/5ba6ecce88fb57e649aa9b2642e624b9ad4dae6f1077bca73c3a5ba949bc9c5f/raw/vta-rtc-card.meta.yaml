@@ -1,0 +1,8 @@
+doc_id: vta-rtc-card
+url: https://www.vta.org/fares/regional-transit-connection-card
+final_url: https://www.vta.org/fares/regional-transit-connection-card
+fetch_date: '2026-12-07'
+http_status: 200
+format: html
+sha256: 537f955d0d9bcc1878821ab921abd92d48822d07bfd23f38f07759b59a2c4d6d
+bytes: 55847

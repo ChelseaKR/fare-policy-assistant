@@ -1,0 +1,468 @@
+{
+  "agencies": [
+    "AC Transit",
+    "CCCTA",
+    "E-tran",
+    "FAX",
+    "HTA",
+    "MST",
+    "Marin Transit",
+    "SBMTD",
+    "SCMTD",
+    "SJRTD",
+    "SLORTA",
+    "SacRT",
+    "SamTrans",
+    "SolTrans",
+    "VINE",
+    "VTA",
+    "WestCAT",
+    "Yolobus"
+  ],
+  "archive_schema": 2,
+  "archived_at": "2026-12-07T08:21:38+00:00",
+  "artifacts": {
+    "chunks.jsonl": {
+      "bytes": 365692,
+      "sha256": "3a0d2a0883bb0813e577dba730d30a1104346428801547b4e1296cd88bf612e4"
+    },
+    "manifest.snapshot.yaml": {
+      "bytes": 11192,
+      "sha256": "7ff7b117a6d01cdd22d90f9e6ac8b0025777124c8d05cbe2d3cd1cedab139cac"
+    },
+    "raw/actransit-discounts.html": {
+      "bytes": 45818,
+      "sha256": "c29e4b443e082cf04a26bf6c79725c087d07113a823656950707f56dd0603482"
+    },
+    "raw/actransit-discounts.meta.yaml": {
+      "bytes": 257,
+      "sha256": "895130106015a3a92351140235bc84a8e5559a404102d7fc7f4a799eccc8e2ce"
+    },
+    "raw/actransit-fares-es.html": {
+      "bytes": 59178,
+      "sha256": "c1e3581aa4a7f77ad2925b7e851c5e31658c5c8301bff28c2e9ca7236525993d"
+    },
+    "raw/actransit-fares-es.meta.yaml": {
+      "bytes": 254,
+      "sha256": "e68ef9d97c08aad3a681feab660e54b8c642a706537d1d4eabcb81e3a2cb0268"
+    },
+    "raw/actransit-fares.html": {
+      "bytes": 58415,
+      "sha256": "fc5e3a9d13691ea486477bf5124454d1101bf5bbdf9fdfa8bd5bd9b38a4bdd82"
+    },
+    "raw/actransit-fares.meta.yaml": {
+      "bytes": 245,
+      "sha256": "e3f63dc0faaeb77c7ade259b19e4b8c7370ea93f603ce7f01a335ab67f21096a"
+    },
+    "raw/cccta-clipper-card.html": {
+      "bytes": 69622,
+      "sha256": "a16a4cd410073936f88d312fc107053190471dce5273badb44fec11c25da3672"
+    },
+    "raw/cccta-clipper-card.meta.yaml": {
+      "bytes": 282,
+      "sha256": "d24979a08a275e2b0cc775435a126f5aea24122d3710f33831d705449685b9f6"
+    },
+    "raw/cccta-fare-types-prices.html": {
+      "bytes": 61171,
+      "sha256": "eebf6db59c6d00f9534183baf851b2e03ec9226a1742c632aa901f5e1a1dd2c1"
+    },
+    "raw/cccta-fare-types-prices.meta.yaml": {
+      "bytes": 297,
+      "sha256": "22a1e2b3472e0487c86ea0cd6df0af03914beee8c3788a514c5b1db14cc7a06a"
+    },
+    "raw/cccta-link-fares.html": {
+      "bytes": 50912,
+      "sha256": "d7a624013c67ad30b929827bf2e03a866ea5c6658916f267eaa0310673e5b386"
+    },
+    "raw/cccta-link-fares.meta.yaml": {
+      "bytes": 278,
+      "sha256": "02e83164a00d71dabae6ddc7bf10ef079883cca1010453f5e13f465ae66a52d9"
+    },
+    "raw/cccta-rtc-discount-card.html": {
+      "bytes": 60204,
+      "sha256": "6c9106a77c32f1d644c5041bd2281d40d3de49f6b12598ca3a745082fa0a92f3"
+    },
+    "raw/cccta-rtc-discount-card.meta.yaml": {
+      "bytes": 313,
+      "sha256": "0972aebf2cacc42ff78a8a677216e5b9cddff9c8002b4b449cd477436f679ca1"
+    },
+    "raw/cccta-transfers.html": {
+      "bytes": 47657,
+      "sha256": "60491c8bdd07f294409b0088577f9093e62a0d0d01872cb4774c3629dbf62a75"
+    },
+    "raw/cccta-transfers.meta.yaml": {
+      "bytes": 273,
+      "sha256": "bb228b2e34466a208d1cba78b12d6a2467bc89264809709b1d3b9f32ff45f6e4"
+    },
+    "raw/etran-fares.html": {
+      "bytes": 158108,
+      "sha256": "6036c50446fe2e84ec907d0701ad4ff947da4a983c7ba5e6e9c60da191d6c28a"
+    },
+    "raw/etran-fares.meta.yaml": {
+      "bytes": 272,
+      "sha256": "6a8cf5d0a68afc35130ee8bc8e0545148df6f6a64c6b1555e32ebe1e0172d275"
+    },
+    "raw/etran-senior-pass.html": {
+      "bytes": 163713,
+      "sha256": "d851d7f68fbf1d75f5c9a7c075caa49a4414df2f64c2ccf64eff821aff650211"
+    },
+    "raw/etran-senior-pass.meta.yaml": {
+      "bytes": 248,
+      "sha256": "0ebc5299d63becfb33e3c99a2aa4d15b54e51effcdfb956a6291a54475fa58ce"
+    },
+    "raw/fax-fares.html": {
+      "bytes": 94618,
+      "sha256": "755f58d003ddf3f0c976bce9020bed9ef0670d5dec553034cc5d63b35cb2bda6"
+    },
+    "raw/fax-fares.meta.yaml": {
+      "bytes": 279,
+      "sha256": "b757e3a9268e2204fbb8f67cbda6db541c6ba5cea5ec849d661049c9b419607d"
+    },
+    "raw/fax-reduced-fare-program-es.meta.yaml": {
+      "bytes": 423,
+      "sha256": "c8ed23e15f77ea8d3df011ee3b5eb8b4503553e3a74195ee4d2421a49bf1e0a4"
+    },
+    "raw/fax-reduced-fare-program-es.pdf": {
+      "bytes": 427991,
+      "sha256": "5f22de21d7a7d1dffabd3bc434ec3631fbe34ea47595e7d0afc4b6351f952573"
+    },
+    "raw/fax-reduced-fare-program.meta.yaml": {
+      "bytes": 424,
+      "sha256": "c6dc95eae32bf1bdbe789878450b590b55e3eedc412b603b4d9ed3e603689064"
+    },
+    "raw/fax-reduced-fare-program.pdf": {
+      "bytes": 413028,
+      "sha256": "0fc1a59a8db4a46415ffb1f63435326b0698c1004286049fda7db096a17699e5"
+    },
+    "raw/hta-fares.html": {
+      "bytes": 139571,
+      "sha256": "76f613b9c74034205ab24f700021a1dbc4988db7e599b3fb105d95e6b78dcc90"
+    },
+    "raw/hta-fares.meta.yaml": {
+      "bytes": 222,
+      "sha256": "e24323c07909ae4dbe84ef18dbb136f4d540c69aa487e1bc2a5a588b3ac6dfdf"
+    },
+    "raw/marin-31day-transition.html": {
+      "bytes": 35776,
+      "sha256": "2bc8746c8607fef4035bfac4190a91f4dba6c74d5782c7343117fc4ea6461f9c"
+    },
+    "raw/marin-31day-transition.meta.yaml": {
+      "bytes": 286,
+      "sha256": "9781180a66380ec27aaabfda020b7fa8d19b9ad5a5dacebe38378d733c1d468e"
+    },
+    "raw/marin-clipper.html": {
+      "bytes": 45281,
+      "sha256": "0b8b26cf4c6893a822cfecdebce87bac8f21355c7d064be9b3c1859b933f3a26"
+    },
+    "raw/marin-clipper.meta.yaml": {
+      "bytes": 271,
+      "sha256": "f85a98a1f05d0f6c3af722f4b9d745e9e40c4b07e97acc55491754fa533ecb94"
+    },
+    "raw/marin-fares.html": {
+      "bytes": 41536,
+      "sha256": "aef79901b6f0203e2c4722a458950d9fec5dd23b177ee46039b1f5e81c7e9dcf"
+    },
+    "raw/marin-fares.meta.yaml": {
+      "bytes": 239,
+      "sha256": "cb849e5fe384e6d10a2f4ef4de2710a0e2c4ff612a1e3045d4ff6f408b0c13de"
+    },
+    "raw/mst-fares-benefits.html": {
+      "bytes": 118342,
+      "sha256": "cd4a85c690d67f746de93929d0c0adb26496a4f563b65e4472cc8bd290281e91"
+    },
+    "raw/mst-fares-benefits.meta.yaml": {
+      "bytes": 249,
+      "sha256": "a384cb044f53d2b55ef0d82726e5aadc3a981b5e0062afd3c45491e75c319b01"
+    },
+    "raw/mst-fares-es.html": {
+      "bytes": 147640,
+      "sha256": "2fc75d35899ce3230294cc8d940d5364ae237786cdac1f4690f74fab7102e0f6"
+    },
+    "raw/mst-fares-es.meta.yaml": {
+      "bytes": 231,
+      "sha256": "b831d5d14f9645f3fe3bd0ed775c9331bf2fe2b3a967d47b8f43f9be9e1a44f5"
+    },
+    "raw/mst-fares.html": {
+      "bytes": 148162,
+      "sha256": "707a483f0a41195ed0461e2222b6cf776582a198002036dfea00e8f718d94e5e"
+    },
+    "raw/mst-fares.meta.yaml": {
+      "bytes": 222,
+      "sha256": "0d04761d0224ae5a616d52a3fb5fc3ecae653acd9407657e0eaffa18d48dd9d7"
+    },
+    "raw/mst-veterans-resource.html": {
+      "bytes": 122557,
+      "sha256": "95273f6cbb2c85fe14ae11998772237f3d1061c801ec32503946b38a0b87fc32"
+    },
+    "raw/mst-veterans-resource.meta.yaml": {
+      "bytes": 276,
+      "sha256": "a08bec37d4d0eacd3ca63095f0ff54742cd5aa0cf45b44c1f28478c3b82f97d3"
+    },
+    "raw/sacrt-fares.html": {
+      "bytes": 285461,
+      "sha256": "ef48b26f6eb6b78bbe92d64b24a623ae9d2e9ae30486382c91f451cf5e89f7fc"
+    },
+    "raw/sacrt-fares.meta.yaml": {
+      "bytes": 236,
+      "sha256": "6a9d67e2946cd43fa855ec4d7f4a0be5f6384db3526306abd41c91ce70e636ce"
+    },
+    "raw/samtrans-clipper.html": {
+      "bytes": 129903,
+      "sha256": "079910a9986aea7793acacb8ed7db3f103ebd929d30bed1a786d42848f815f1f"
+    },
+    "raw/samtrans-clipper.meta.yaml": {
+      "bytes": 261,
+      "sha256": "837d5eec8589148269e4df4e356ed6dbbf9fc508b758220a521a6f4d8a284d62"
+    },
+    "raw/samtrans-fare-types.html": {
+      "bytes": 106327,
+      "sha256": "48bf4a955ef0ffee7f3fc6e488bd9e924b332429f4125f048fbc2006e5c97f22"
+    },
+    "raw/samtrans-fare-types.meta.yaml": {
+      "bytes": 270,
+      "sha256": "4e6b726ba61a4423aec32545f363d6b0f31a13508d1003f3fedd8e2632c797bf"
+    },
+    "raw/samtrans-fares.html": {
+      "bytes": 99887,
+      "sha256": "8a16d199e40cf5a22c9e05ea421e5270c0ebf121f52d1a1baa20926dae342b55"
+    },
+    "raw/samtrans-fares.meta.yaml": {
+      "bytes": 242,
+      "sha256": "5aa195b0f3b97cc1ddc5742557864cfa574bf965a1c585d303dd28ba3c54e5ee"
+    },
+    "raw/sbmtd-farechange.html": {
+      "bytes": 185014,
+      "sha256": "4deee4522a971efbcae1c4b2caefd044f9910748fd9fdabe872c94dd920bb864"
+    },
+    "raw/sbmtd-farechange.meta.yaml": {
+      "bytes": 243,
+      "sha256": "8d57f960b31270362d57587a271e142a5a813d1f1466a087b5bc028603d65d01"
+    },
+    "raw/sbmtd-fares-passes.html": {
+      "bytes": 123999,
+      "sha256": "44064995098083ec6de8ff0557ef4e4a3242b0c17832728b869e5a2605bf2330"
+    },
+    "raw/sbmtd-fares-passes.meta.yaml": {
+      "bytes": 249,
+      "sha256": "d5f13d2bbae28e8433550715c0a4b4d97a68221658595c06946b3f2567c0994e"
+    },
+    "raw/scmtd-accessibility.html": {
+      "bytes": 134825,
+      "sha256": "c041f215377765a5e13e0abbf44d748f36a3268ab386e5c3c4d51b87386e8287"
+    },
+    "raw/scmtd-accessibility.meta.yaml": {
+      "bytes": 278,
+      "sha256": "77ff3988139299855792230a45ebdba5889832332fd983356a6619ce22e2bcc7"
+    },
+    "raw/scmtd-fares-passes.html": {
+      "bytes": 147685,
+      "sha256": "6baaca8bca534934177f11a9b3947379faf522e207b23eb2bb5b7b0794415381"
+    },
+    "raw/scmtd-fares-passes.meta.yaml": {
+      "bytes": 275,
+      "sha256": "ba06e5d3112eb89ca849737e3a3379c52371d463706d972e87ba97b476db3d83"
+    },
+    "raw/scmtd-tap2cruz.html": {
+      "bytes": 88593,
+      "sha256": "14fd355a3d880b15a8caa6f1b397b08daf294ce86345286265f11e26f3b1d3e8"
+    },
+    "raw/scmtd-tap2cruz.meta.yaml": {
+      "bytes": 240,
+      "sha256": "140bf101a24ec7584906ca40827e387c0a1f1856974323d3fa82328c4f239bf4"
+    },
+    "raw/sjrtd-dfc.html": {
+      "bytes": 116541,
+      "sha256": "6e024107dad79632080c2202b027ccad17320343521da637dc92ef9c65131f5b"
+    },
+    "raw/sjrtd-dfc.meta.yaml": {
+      "bytes": 258,
+      "sha256": "9c3fdf6fa64092f51812ab2d0839b39e875f83c053d76e747fa41f26ef13c894"
+    },
+    "raw/sjrtd-fares.html": {
+      "bytes": 144385,
+      "sha256": "d3d1fc63083c4c2a5e3dde2856dab52415ea9897f53dc8a74ba4198f4acaa548"
+    },
+    "raw/sjrtd-fares.meta.yaml": {
+      "bytes": 244,
+      "sha256": "d0410088bde969f217c9a5dcafeee72ee64d02b6764555af0667161368ff0e71"
+    },
+    "raw/slorta-contactless.html": {
+      "bytes": 112708,
+      "sha256": "cc266a58d14d29057c8bb57bb689031591a5411d99c0f1d8ff19948e3ca323c7"
+    },
+    "raw/slorta-contactless.meta.yaml": {
+      "bytes": 269,
+      "sha256": "5dcd4011eec7ccf6b020ebffdc3346484934b26933c7b0fe22631703f966ff49"
+    },
+    "raw/slorta-discounts.html": {
+      "bytes": 107253,
+      "sha256": "932df1b4c48f0c2e09ceee82e8bc427db80d6690df8756fcea15306f76d42051"
+    },
+    "raw/slorta-discounts.meta.yaml": {
+      "bytes": 263,
+      "sha256": "5eed5fd3acd99526a833ed9c4143a08780dbd570fa61c46104155aa83687976d"
+    },
+    "raw/slorta-fares.html": {
+      "bytes": 100144,
+      "sha256": "80ef807f0edd1c714bbcabbed3ec0a6c7d50d8bc53a74b1872aa0ce8b83e45b4"
+    },
+    "raw/slorta-fares.meta.yaml": {
+      "bytes": 239,
+      "sha256": "3f7e69fc56e06b43f27c788fccb79e94c867c5c277f367dcf1097d86c2c15bf4"
+    },
+    "raw/slorta-passes.html": {
+      "bytes": 107852,
+      "sha256": "76683c79f7f5dcfe960199400f7ee294261ca4d6162d871445383a4716795d11"
+    },
+    "raw/slorta-passes.meta.yaml": {
+      "bytes": 254,
+      "sha256": "5e73f50d6ea75fc1b3bee9855e9c47ee17fe4ee75d533164926672aa32eb0504"
+    },
+    "raw/soltrans-clipper-card.html": {
+      "bytes": 40307,
+      "sha256": "8c00d0e182a04677e624d9e14bf0a8d8a068802949d5c16e086d77645f7ae26e"
+    },
+    "raw/soltrans-clipper-card.meta.yaml": {
+      "bytes": 275,
+      "sha256": "bc0767daac21e11b35ae6b174257aa6487c8567139821c6e15b1245e99ee48e6"
+    },
+    "raw/soltrans-fare-table.html": {
+      "bytes": 56944,
+      "sha256": "9580e443c5afbad2d87fa4afd016a07311336f2aeb14ec2fe10ece884a2716e6"
+    },
+    "raw/soltrans-fare-table.meta.yaml": {
+      "bytes": 269,
+      "sha256": "d5bc87d93d94fffe3fac984d459c266e691fd689e35dc8fdbad3122f991028ca"
+    },
+    "raw/soltrans-paperless-fares.html": {
+      "bytes": 38428,
+      "sha256": "fec3a29a8407c7e0b0ebf2efae5f68d66dac695234564a87c2f8edcae66f27ec"
+    },
+    "raw/soltrans-paperless-fares.meta.yaml": {
+      "bytes": 324,
+      "sha256": "db0989720c994849a679c8d1e34d23188e7587b1b22ca4e8f79ce0d0d99d2f24"
+    },
+    "raw/soltrans-ways-to-pay.html": {
+      "bytes": 38312,
+      "sha256": "0146be915a8971ac57659ad90279c59428e3bdb203e451cbe154ea47d9e7b427"
+    },
+    "raw/soltrans-ways-to-pay.meta.yaml": {
+      "bytes": 272,
+      "sha256": "f2d5a414011797ce021165d6922940dfb61db1139cd3141715393a2b345ea3a9"
+    },
+    "raw/vine-fares.html": {
+      "bytes": 51209,
+      "sha256": "67986487b54b2b8425e038d135650f9470f6e6a65473d1fa585e8d837cd6d9e1"
+    },
+    "raw/vine-fares.meta.yaml": {
+      "bytes": 238,
+      "sha256": "ac0f843f91cb22b9dccf79cb8331f998033dd39590bca1a051e193db762e066e"
+    },
+    "raw/vine-go.html": {
+      "bytes": 60948,
+      "sha256": "bb2706eda1b960ddb1d6e4c89b98a2617953950c1269ab5c621ca1a57f7ec253"
+    },
+    "raw/vine-go.meta.yaml": {
+      "bytes": 239,
+      "sha256": "15d49c280ee2e79e827714532e40b610c867d03a014bc4cd1d48e042b0d98485"
+    },
+    "raw/vta-fares.html": {
+      "bytes": 107596,
+      "sha256": "878265e35fc645d08cfe30956dffcf52672054c1129bdb77a8256c8485a3f7a8"
+    },
+    "raw/vta-fares.meta.yaml": {
+      "bytes": 234,
+      "sha256": "20ca2ea188bb95af250931595fe15b1c4cbbcd8073e68442950ff3af1607f8db"
+    },
+    "raw/vta-regional-transfers.html": {
+      "bytes": 71350,
+      "sha256": "a44add5c89c6c02d6f751f038d2a15d208555a195bdefc1e9ed33bd2ce405c81"
+    },
+    "raw/vta-regional-transfers.meta.yaml": {
+      "bytes": 284,
+      "sha256": "df2f65f1d1f6b2862c6ca1974ae1dce43ee635d834105325f6996103a6250cc7"
+    },
+    "raw/vta-rtc-card.html": {
+      "bytes": 55847,
+      "sha256": "537f955d0d9bcc1878821ab921abd92d48822d07bfd23f38f07759b59a2c4d6d"
+    },
+    "raw/vta-rtc-card.meta.yaml": {
+      "bytes": 296,
+      "sha256": "63e1044d89cbc0d3f069d26bde4d4c8b662e898b8b70371b4dc3fd823c769af0"
+    },
+    "raw/westcat-buying.html": {
+      "bytes": 25718,
+      "sha256": "8c104d15f4be7c5dba00d1addb13a12cc8617eb7c31f203f219bed38fbc39fd0"
+    },
+    "raw/westcat-buying.meta.yaml": {
+      "bytes": 262,
+      "sha256": "475ffc9c35b74f6e976c545920b73191ee262f3d6228b45aa992a284edb3f005"
+    },
+    "raw/westcat-clipper.html": {
+      "bytes": 29569,
+      "sha256": "d7c45ae731ee9abba07880f59e73973d6c0488691f6a5dbf5e7ed5aad1487e3c"
+    },
+    "raw/westcat-clipper.meta.yaml": {
+      "bytes": 265,
+      "sha256": "1de82e5a7eca68fdd56ab593978d88cf263c9f527e796c07ab212326cba9ea3a"
+    },
+    "raw/westcat-fares-all.html": {
+      "bytes": 35223,
+      "sha256": "f73991c8d0dfe894f71440fa84c734d30053e10ae39f4dc8fd613c8cbc889923"
+    },
+    "raw/westcat-fares-all.meta.yaml": {
+      "bytes": 259,
+      "sha256": "4cf99afa817e05f8363ee697e0c366265a0bd5b1873635b7f7258851aa5ec359"
+    },
+    "raw/westcat-transfers.html": {
+      "bytes": 26613,
+      "sha256": "662866a849d6217157e729516d83386a34feb1b158dafd8ddfcc1d00e351d440"
+    },
+    "raw/westcat-transfers.meta.yaml": {
+      "bytes": 271,
+      "sha256": "2a32b6923a0c5c0c522636e8ef882dce2ea572c0d8c51a3b1a8158382193bc3f"
+    },
+    "raw/yolobus-fares.html": {
+      "bytes": 92176,
+      "sha256": "639a3ccfd6f3e04b9e93076ea9f141adfe79384d1ebb52198e1f1699703ea7c6"
+    },
+    "raw/yolobus-fares.meta.yaml": {
+      "bytes": 233,
+      "sha256": "18bd71dea4973fd9884403ff9c13dceb719b03b523a5f0b3a9ac9c0a7a4cded2"
+    },
+    "raw/yolobus-purchasing.html": {
+      "bytes": 83230,
+      "sha256": "5257a113f86b5dcbd93f6fada708877374c3d3c07e1d79c9b74b9b5c53b4b148"
+    },
+    "raw/yolobus-purchasing.meta.yaml": {
+      "bytes": 282,
+      "sha256": "fb3bbf7c70cf7e7fe493a56ab20bdc0f2fe3eb60a11dfa46d8ac887dfcc2d2bf"
+    },
+    "raw/yolobus-reduced-fare-id.html": {
+      "bytes": 75985,
+      "sha256": "b94affc15eaf1b49bf6c61f456e0ce3f7418f231345097d5cb40dd2edddbc3d5"
+    },
+    "raw/yolobus-reduced-fare-id.meta.yaml": {
+      "bytes": 259,
+      "sha256": "a7924f9878950678f3867550bcf4756bd5b4f286692247ad1b3b4e28a6eea820"
+    },
+    "source-evidence.json": {
+      "bytes": 20656,
+      "sha256": "92fcac23658bd18b7a01fcf20cea2b9c1fd004e2221c26968a7d4aa859e4a194"
+    }
+  },
+  "as_of": "2026-12-07",
+  "chunks": 306,
+  "content_version": "58c64661ac2146243376fce30b5c9018a2458adc3ff5b5a4f9d99bcd6e8e7706",
+  "content_version_short": "58c64661ac21",
+  "corpus_version": "6d249399ddf5",
+  "documents": 52,
+  "evidence": "raw_and_receipts_verified",
+  "identity_schemas": {
+    "content": "fare-assistant.content.v1",
+    "snapshot": "fare-assistant.snapshot.v1"
+  },
+  "scope": "web_policy",
+  "snapshot_version": "5ba6ecce88fb57e649aa9b2642e624b9ad4dae6f1077bca73c3a5ba949bc9c5f",
+  "snapshot_version_short": "5ba6ecce88fb"
+}

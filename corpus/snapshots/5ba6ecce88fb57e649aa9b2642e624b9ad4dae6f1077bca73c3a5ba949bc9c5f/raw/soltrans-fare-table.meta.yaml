@@ -1,0 +1,8 @@
+doc_id: soltrans-fare-table
+url: https://www.soltrans.org/fares/fare-table
+final_url: https://www.soltrans.org/fares/fare-table
+fetch_date: '2026-12-07'
+http_status: 200
+format: html
+sha256: 9580e443c5afbad2d87fa4afd016a07311336f2aeb14ec2fe10ece884a2716e6
+bytes: 56944

@@ -1,0 +1,8 @@
+doc_id: westcat-transfers
+url: https://www.westcat.org/home/FaresTransfers
+final_url: https://www.westcat.org/home/FaresTransfers
+fetch_date: '2026-12-07'
+http_status: 200
+format: html
+sha256: 662866a849d6217157e729516d83386a34feb1b158dafd8ddfcc1d00e351d440
+bytes: 26613

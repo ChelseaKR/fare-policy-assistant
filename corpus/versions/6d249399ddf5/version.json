@@ -1,0 +1,28 @@
+{
+  "corpus_version": "6d249399ddf5",
+  "content_version": "58c64661ac2146243376fce30b5c9018a2458adc3ff5b5a4f9d99bcd6e8e7706",
+  "as_of": "2026-12-07",
+  "agencies": [
+    "AC Transit",
+    "CCCTA",
+    "E-tran",
+    "FAX",
+    "HTA",
+    "MST",
+    "Marin Transit",
+    "SBMTD",
+    "SCMTD",
+    "SJRTD",
+    "SLORTA",
+    "SacRT",
+    "SamTrans",
+    "SolTrans",
+    "VINE",
+    "VTA",
+    "WestCAT",
+    "Yolobus"
+  ],
+  "documents": 52,
+  "chunks": 306,
+  "archived_at": "2026-12-07T08:21:38+00:00"
+}

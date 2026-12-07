@@ -1,8 +1,8 @@
 doc_id: vine-fares
 url: https://vinetransit.com/fares/
 final_url: https://vinetransit.com/fares/
-fetch_date: '2026-08-14'
+fetch_date: '2026-12-07'
 http_status: 200
 format: html
-sha256: 4d63afd47bbbc7f499f22b256a46794299346dd417087fc8a1422a324f00912f
-bytes: 48037
+sha256: 67986487b54b2b8425e038d135650f9470f6e6a65473d1fa585e8d837cd6d9e1
+bytes: 51209

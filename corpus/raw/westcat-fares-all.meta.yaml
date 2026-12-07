@@ -1,8 +1,8 @@
 doc_id: westcat-fares-all
 url: https://www.westcat.org/home/FaresAll
 final_url: https://www.westcat.org/home/FaresAll
-fetch_date: '2026-08-14'
+fetch_date: '2026-12-07'
 http_status: 200
 format: html
-sha256: c3262ced1eb836547e4216e9f2a7c0f1aed53d21d32cb351d606bb55816f6a3c
-bytes: 37032
+sha256: f73991c8d0dfe894f71440fa84c734d30053e10ae39f4dc8fd613c8cbc889923
+bytes: 35223

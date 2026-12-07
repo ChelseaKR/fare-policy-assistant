@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Fares</title>
+    
+    <link rel="stylesheet" href="/lib/bootstrap/dist/css/bootstrap.css" />
+    <link rel="stylesheet" href="/css/site.css" />
+    <link rel="stylesheet" href="https://use.typekit.net/whb7phd.css" />
+
+
+    <script async src='https://docaccess.com/docbox.js'></script>
+    <link rel="shortcut icon" href="/Images/wc-favicon.ico" type="image/x-icon">
+    <link rel="icon" href="/Images/wc-favicon.ico" type="image/x-icon">
+    <meta name="description" content="WestCAT is a public transportation service in western Contra Costa County.The Western Contra Costa County Transit was established in August 1977 as a Joint Exercise of Powers Agreement between Contra Costa County and the cities of Hercules and Pinole.">
+    <meta name="robots" content="index, follow" />
+
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-150206025-1"></script>
+    <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag() { dataLayer.push(arguments); }
+            gtag('js', new Date());
+
+            gtag('config', 'UA-150206025-1');
+    </script>
+    <style>
+
+            @media only screen and (max-width:991px) {
+                .navbar-text {
+                    display: none;
+                }
+
+                #menu {
+                    margin: 0px !important;
+                }
+                /*#promo {
+                            position: relative;
+                            top: -150px;
+                        }
+
+                        #logo {
+                            position: relative;
+                            top: 150px;
+                        }*/
+            }
+    </style>
+
+</head>
+<body class="mt-0 pt-0">
+    <a b-17d0hja477 href="#main" class="sr-only">Skip to main content</a>
+    <header b-17d0hja477>
+        <div b-17d0hja477 class="container-fluid" style="background-color:#204782">
+            <div b-17d0hja477 class="row position-relative">
+                <div b-17d0hja477 class="col-xl-3 order-1 order-xl-0 logo" id="logo"><a class="d-inline-block w-100 h-100" style="text-decoration:none;" aria-label="Home Page" href="/"></a></div>
+                <div b-17d0hja477 class="col-xl-9 order-0 order-xl-1 text-center">
+                    <div b-17d0hja477 class="position-relative" style="cursor:pointer">
+                        <div b-17d0hja477 id="bannerLnav" role="button" aria-label="Previous slide" tabindex="0"></div>
+                        <div b-17d0hja477 id="promo" class="promo" tabindex="0"></div>
+                        <div b-17d0hja477 id="bannerRnav" role="button" tabindex="0" aria-label="Next slide"></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <div b-17d0hja477 style="background-color:#90b836;padding:3px;"></div>
+        <div b-17d0hja477 class="container" id="menu">
+            <nav b-17d0hja477 class="navbar navbar-expand-lg navbar-light">
+
+                <button b-17d0hja477 class="navbar-toggler" type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent"
+                        aria-controls="navbarSupportedContent"
+                        aria-expanded="false"
+                        aria-label="Toggle navigation">
+                    <span b-17d0hja477 class="navbar-toggler-icon text-dark"></span>
+                </button>
+
+                <div b-17d0hja477 class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul b-17d0hja477 class="navbar-nav mr-auto ml-auto">
+                        <li b-17d0hja477 class="nav-item dropdown">
+
+                            <a b-17d0hja477 class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                OUR SERVICES
+                            </a>
+
+                            <div b-17d0hja477 class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <p b-17d0hja477>
+                                    <a class="dropdown-item" href="/Home/ServLynx">LYNX Bus to San Francisco</a>
+                                    <a class="dropdown-item" href="/Home/ServLocalBus">Local Bus</a>
+                                    <a class="dropdown-item" href="/Home/ServADAPara">ADA Paratransit</a>
+                                    <a class="dropdown-item" href="/Home/ServDial">Senior Dial-a-Ride</a>
+                                    <a class="dropdown-item" href="/Home/ServJxExpress">Express Bus to BART</a>
+
+                                </p>
+                            </div>
+
+                        </li>
+                        <li b-17d0hja477 class="navbar-text">|</li>
+                        <li b-17d0hja477 class="nav-item dropdown">
+                            <a b-17d0hja477 class="nav-link dropdown-toggle" href="#" id="navbarDropdown2" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">ROUTES &#8226; MAPS &#8226; SCHEDULES</a>
+
+                            <div b-17d0hja477 class="dropdown-menu" aria-labelledby="navbarDropdown2">
+                                <div b-17d0hja477 class="container-fluid" style="width:750px;">
+                                    <div b-17d0hja477 class="row">
+                                        <div b-17d0hja477 class="col-sm-4">
+                                            <p b-17d0hja477><a href="/Home/SchedSysMap"><span b-17d0hja477 class="schedDropItemHead">SYSTEM MAP with ALL ROUTES</span></a></p>
+                                            <p b-17d0hja477><a href="/Home/SchedHoliday"><span b-17d0hja477 class="schedDropItemHead">HOLIDAY SCHEDULE</span></a></p>
+
+                                            <p b-17d0hja477><a target="_blank" href="/Home/SchedPrintable?pdfPath=~%2FPdf%2F09122026-Schedule.pdf"><span b-17d0hja477 class="schedDropItemHead">PRINTABLE SCHEDULE (PDF)</span></a></p>
+                                        </div>
+                                        <div b-17d0hja477 class="col-sm-3 navColumnLine">
+                                            <p b-17d0hja477 class="schedDropItemHead">WEEKDAY ROUTES</p>
+                                            <div b-17d0hja477 class="container">
+                                                <div b-17d0hja477 class="row">
+                                                    <div b-17d0hja477 class="col-lg-6">
+                                                        <a class="dropdown-item" href="/Home/ScheduleView?routeId=75">LYNX</a>
+                                                        <a class="dropdown-item" href="/Home/ScheduleView?routeId=79">10</a>
+                                                        <a class="dropdown-item" href="/Home/ScheduleView?routeId=80">11</a>
+                                                        <a class="dropdown-item" href="/Home/ScheduleView?routeId=81">12</a>
+                                                        <a class="dropdown-item" href="/Home/ScheduleView?routeId=82">15</a>
+                                                        <a class="dropdown-item" href="/Home/ScheduleView?routeId=83">16</a>
+
+                                                    </div>
+                                                    <div b-17d0hja477 class="col-lg-6">
+
+                                                        <a class="dropdown-item" href="/Home/ScheduleView?routeId=76">30Z</a>
+                                                        <a class="dropdown-item" href="/Home/ScheduleView?routeId=84">C3</a>
+                                                        <a class="dropdown-item" href="/Home/ScheduleView?routeId=74">JPX</a>
+                                                        <a class="dropdown-item" href="/Home/ScheduleView?routeId=73">JX</a>
+                                                        <a class="dropdown-item" href="/Home/ScheduleView?routeId=72">J (JR/JL)</a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div b-17d0hja477 class="col-sm-3 navColumnLine">
+                                            <p b-17d0hja477 class="schedDropItemHead">SATURDAY ROUTES</p>
+
+                                            <a class="dropdown-item" href="/Home/ScheduleView?routeId=86">11</a>
+                                            <a class="dropdown-item" href="/Home/ScheduleView?routeId=87">19</a>
+                                            <a class="dropdown-item" href="/Home/ScheduleView?routeId=85">J (JR/JL)</a>
+
+                                        </div>
+                                        <div b-17d0hja477 class="col-sm-2 navColumnLine">
+                                            <p b-17d0hja477 class="schedDropItemHead">SUNDAY ROUTES</p>
+                                            <a class="dropdown-item" href="/Home/ScheduleView?routeId=85">J (JR/JL)</a>
+                                        </div>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </li>
+                        <li b-17d0hja477 class="nav-item dropdown">
+
+                            <a b-17d0hja477 class="nav-link dropdown-toggle" href="#" id="navbarDropdown3" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                FARES &#8226; PASSES &#8226; TRANSFERS
+                            </a>
+
+                            <div b-17d0hja477 class="dropdown-menu" aria-labelledby="navbarDropdown3">
+                                <p b-17d0hja477>
+                                    <a class="dropdown-item" href="/Home/FaresAll">All Fares</a>
+                                    <a class="dropdown-item" href="/Home/FaresTransfers">Transfers</a>
+                                    <a class="dropdown-item" href="/Home/FaresClipper">Clipper Card</a>
+                                    <a class="dropdown-item" href="/Home/FaresBuying">Buying &amp; Ordering Passes</a>
+
+                                </p>
+                            </div>
+                        </li>
+                        <li b-17d0hja477 class="navbar-text">|</li>
+                        <li b-17d0hja477 class="nav-item dropdown">
+                            <a b-17d0hja477 class="nav-link dropdown-toggle" href="#" id="navbarDropdown4" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                RIDER RESOURCES
+                            </a>
+
+                            <div b-17d0hja477 class="dropdown-menu" aria-labelledby="navbarDropdown4">
+                                <p b-17d0hja477>
+                                    <a class="dropdown-item" href="/Home/TextAlerts">Text Alerts</a>
+                                    <a class="dropdown-item" href="/Home/RiderLostFound">Lost &amp; Found</a>
+                                    <a class="dropdown-item" href="/Home/RiderBike">Bikes/Scooters on Buses</a>
+                                    <a class="dropdown-item" href="/Home/RiderHowTo">How to Ride</a>
+                                    <a class="dropdown-item" href="/Home/RiderFAQ">FAQs</a>
+                                    <a class="dropdown-item" href="/Home/RiderAcc">Accessibility</a>
+                                    <a class="dropdown-item" href="/Home/RiderADA">ADA Reasonable Modification</a>
+                                    <a class="dropdown-item" href="/Home/RiderParking">Parking / Park &amp; Ride</a>
+                                    <a class="dropdown-item" href="/Home/RiderSafety">Safety</a>
+                                    <a class="dropdown-item" href="/Home/TravelTraining">Travel Training</a>
+                                    <a class="dropdown-item" href="/Home/RiderServiceAnimals">Service Animals/Pets on Buses</a>
+                                    <a class="dropdown-item" href="/Home/BusToSchool">Buses to Schools</a>
+                                </p>
+                            </div>
+
+                        </li>
+                        <li b-17d0hja477 class="navbar-text">|</li>
+                        <li b-17d0hja477 class="nav-item dropdown">
+                            <a b-17d0hja477 class="nav-link dropdown-toggle" href="#" id="navbarDropdown5" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                CONTACT US
+                            </a>
+
+                            <div b-17d0hja477 class="dropdown-menu" aria-labelledby="navbarDropdown5">
+                                <p b-17d0hja477>
+                                    <a b-17d0hja477 href="https://user.govoutreach.com/westcattransitca/support.php?cmd=shell" class="dropdown-item">Customer Comment Form</a>
+                                    <a class="dropdown-item" href="/Home/Contact">Address/Hours/Phone/Fax</a>
+                                </p>
+                            </div>
+                        </li>
+                        <li b-17d0hja477 class="navbar-text">|</li>
+                        <li b-17d0hja477 class="nav-item">
+                            <div b-17d0hja477 id="google_translate_element" class="pt-2 pl-2"></div>
+                        </li>
+                    </ul>
+
+                </div>
+            </nav>
+        </div>
+        <div b-17d0hja477 style="background-color:#2d4f9e;padding:3px;"></div>
+    </header>
+    <main b-17d0hja477 id="main">
+        
+
+<div class="container-fluid wcBody">
+    <div class="row">
+
+        <div class="col-xl-2">
+            <div class="container rounded border SideNavBlock">
+    <div class="SideNavItem"><a href="FaresAll">All Fares</a></div>
+    <div class="SideNavItem"><a href="FaresTransfers">Transfers</a></div>
+    <div class="SideNavItem"><a href="FaresClipper">Clipper Card</a></div>
+    <div class="SideNavItem"><a href="FaresBuying">Buying and Ordering Passes</a></div>
+    
+</div>
+
+
+        </div>
+        <div class="col-xl-4 pb-3">
+
+            <style>
+    .table th {
+        font-size:small;
+        text-align:center;
+    }
+</style>
+<table class="table table-striped table-sm text-left">
+    <thead>
+        <tr>
+            <th>CASH FARES (one-way)**</th>
+            <th>Age 6-64</th>
+            <th>Age 65+ / Disabled/Medicare*</th>
+            <th>Under age 6</th>
+        </tr>
+            <tr>
+                <td class="FaresText">Local Fixed Route and Express Bus</td>
+                <td class="text-center FaresText">
+$1.75
+                </td>
+                <td class="text-center FaresText">
+                    $0.75
+                </td>
+                <td class="text-center FaresText">Free</td>
+            </tr>
+            <tr>
+                <td class="FaresText">LYNX Transbay Bus</td>
+                <td class="text-center FaresText">
+$5.00
+                </td>
+                <td class="text-center FaresText">
+                    $2.00
+                </td>
+                <td class="text-center FaresText">Free</td>
+            </tr>
+            <tr>
+                <td class="FaresText">ADA Paratransit Local</td>
+                <td class="text-center FaresText">
+$1.25
+                </td>
+                <td class="text-center FaresText">
+                    $1.25
+                </td>
+                <td class="text-center FaresText">Free</td>
+            </tr>
+            <tr>
+                <td class="FaresText">ADA Paratransit Regional</td>
+                <td class="text-center FaresText">
+$3.00
+                </td>
+                <td class="text-center FaresText">
+                    $3.00
+                </td>
+                <td class="text-center FaresText">Free</td>
+            </tr>
+            <tr>
+                <td class="FaresText">Senior Dial-a-Ride Local</td>
+                <td class="text-center FaresText">
+ N/A
+                </td>
+                <td class="text-center FaresText">
+                    $1.25
+ (senior only)                </td>
+                <td class="text-center FaresText">Free</td>
+            </tr>
+            <tr>
+                <td class="FaresText">Senior Dial-a-Ride Regional&#x2020;&#x2020;</td>
+                <td class="text-center FaresText">
+ N/A
+                </td>
+                <td class="text-center FaresText">
+                    $3.00
+ (senior only)                </td>
+                <td class="text-center FaresText">Free</td>
+            </tr>
+        <tr>
+            <th>TRANSFER FARES</th>
+            <th>Age 6-64</th>
+            <th>Age 65+ / Disabled/Medicare*</th>
+            <th>Under age 6</th>
+        </tr>
+            <tr>
+                <td class="FaresText">To WestCAT fixed Route Buses From AC Transit</td>
+                <td class="text-center FaresText">
+$1.00                </td>
+                <td class="text-center FaresText">
+$0.50
+                </td>
+                <td class="text-center FaresText">Free</td>
+            </tr>
+            <tr>
+                <td class="FaresText">From WestCAT Local Fixed Route Buses to WestCAT LYNX</td>
+                <td class="text-center FaresText">
+$3.25                </td>
+                <td class="text-center FaresText">
+$1.25
+                </td>
+                <td class="text-center FaresText">Free</td>
+            </tr>
+            <tr>
+                <td class="FaresText">From WestCAT Local Bus to another WestCAT Local Bus</td>
+                <td class="text-center FaresText">
+Free with transfer slip at shared bus stops only                </td>
+                <td class="text-center FaresText">
+Free with transfer slip at shared bus stops only
+                </td>
+                <td class="text-center FaresText">Free</td>
+            </tr>
+        <tr>
+            <th>PASS PRICES</th>
+            <th>Age 6-64</th>
+            <th>Age 65+ / Disabled/Medicare*</th>
+            <th>Under age 6</th>
+        </tr>
+            <tr>
+                <td class="FaresText">LYNX 10-Ride Passes</td>
+                <td class="text-center FaresText">
+$50.00
+                </td>
+                <td class="text-center FaresText">
+                    $20.00
+
+                </td>
+                <td class="text-center FaresText">N/A</td>
+            </tr>
+            <tr>
+                <td class="FaresText">LYNX 31-Day Pass</td>
+                <td class="text-center FaresText">
+$140.00
+                </td>
+                <td class="text-center FaresText">
+                    $70.00
+
+                </td>
+                <td class="text-center FaresText">N/A</td>
+            </tr>
+            <tr>
+                <td class="FaresText">Fixed Route 31-Day Pass</td>
+                <td class="text-center FaresText">
+$40.00
+                </td>
+                <td class="text-center FaresText">
+                    $20.00
+
+                </td>
+                <td class="text-center FaresText">N/A</td>
+            </tr>
+            <tr>
+                <td class="FaresText">Fixed Route Day Pass</td>
+                <td class="text-center FaresText">
+$3.50
+                </td>
+                <td class="text-center FaresText">
+                    $1.50
+
+                </td>
+                <td class="text-center FaresText">N/A</td>
+            </tr>
+            <tr>
+                <td class="FaresText">ADA Paratransit 10-Ride Sheet Local</td>
+                <td class="text-center FaresText">
+$10.00
+                </td>
+                <td class="text-center FaresText">
+                    $10.00
+
+                </td>
+                <td class="text-center FaresText">N/A</td>
+            </tr>
+            <tr>
+                <td class="FaresText">ADA Paratransit  10-Ride Sheet Regional</td>
+                <td class="text-center FaresText">
+$25.00
+                </td>
+                <td class="text-center FaresText">
+                    $25.00
+
+                </td>
+                <td class="text-center FaresText">N/A</td>
+            </tr>
+            <tr>
+                <td class="FaresText">Senior Dial-a-Ride 10-Ride Sheet Local</td>
+                <td class="text-center FaresText">
+N/A
+                </td>
+                <td class="text-center FaresText">
+                    $10.00
+ (senior only)
+                </td>
+                <td class="text-center FaresText">N/A</td>
+            </tr>
+            <tr>
+                <td class="FaresText">Senior Dial-a-Ride 10-Ride Sheet Regional&#x2020;&#x2020;</td>
+                <td class="text-center FaresText">
+N/A
+                </td>
+                <td class="text-center FaresText">
+                    $25.00
+ (senior only)
+                </td>
+                <td class="text-center FaresText">N/A</td>
+            </tr>
+    </thead>
+</table>
+
+
+            <div class="FaresText">* Must present valid Medicare Card to driver when boarding.</div>
+            <div class="FaresText">** Exact fare required when paying cash.</div>
+            <div class="FaresText">† With paying adult. Limit two free riders per paying adult.</div>
+            <div class="FaresText">†† Mon-Fri 9am - 3pm. Restrictions Apply.</div>
+            <p>
+                <div class="FaresText">Other Operators' (i.e. AC Transit, BART, etc.) employee and dependent passes are not accepted on any of WestCAT’s routes.</div>
+        </div>
+
+        <div class="col-xl-6">
+            <div class="h5-style">FARES, PASSES, &amp; TRANSFERS</div>
+            <h1>FARE AND PASS INFORMATION</h1>
+            <p> Full fare is required to ride all WestCAT buses. Failure to pay the required fare is considered Fare Evasion, which is against the Law (California Penal Code 640). Violators are subject to fines and may be banned from riding. </p>
+            <p> WestCAT fares are among the lowest in the Bay Area. We offer a variety of options to pay your fare, including cash and an assortment of passes. We also accept Clipper, the all-inclusive transit pass for the Bay Area. The fare box accepts bills and coins. However, if you are paying with cash, exact fare is required. Transfers are issued and accepted on all WestCAT buses and we accept transfers from neighboring transit agencies.  </p>
+
+
+            <div class="h3-style">Reduced Fare Information</div>
+            <p>
+                To receive a reduced fare, a passenger may be asked to show one of the following:
+
+                <ul>
+                    <li>State issued ID (senior fare)</li>
+                    <li>Clipper Access (RTC)*</li>
+                    <li>Photo ID and Medicare card (not Medi-Cal)</li>
+                    <li>Photo ID and registration receipt / DMV placard</li>
+                    <li>Disabled Veterans ID card (disabled fare)</li>
+                </ul>
+            </p>
+            <p>*Currently, we honor but do not certify Clipper Access (formerly known as the Regional Transit Connection card- RTC). Clipper Access is available to qualified persons with disabilities. Clipper Access cardholders are eligible for reduced fares on Fixed-Route Transit Bus, Rail, and Ferry systems throughout the San Francisco Bay Area. Information on obtaining Clipper Access is at this link: <a href="https://511.org/transit/clipper-access" class="linkBU" target="_blank">Clipper Access</a> </p>
+
+            <div class="h3-style">
+                Day Pass Information
+            </div>
+            <p>Allows pass holder unlimited travel in any direction on local fixed-route and express buses only. Passes are valid only if stamped with correct date and are good for use through the last bus on the service day in which first used.  May be pre-purchased through WestCAT or from the driver on the day of travel. Exact fare is required. Passes will be time stamped.</p>
+            <p>If you pay cash value with your Clipper card, you can automatically earn a day pass for unlimited rides in a single day on most County Connection, Tri Delta Transit, and WestCAT and Wheels routes. Once you pay $3.75 in fares in a day ($1.75 for senior and Clipper Access customers) on any combination of these transit services, your rides will be free of charge for the rest of that day. Free rides and fares paid on WestCAT LYNX Transbay service do not apply toward a Day Pass.</p>
+
+            <div class="h3-style"> ADA Paratransit and Senior Dial-a-Ride Sheets of 10 Information</div>
+            <p>Discount Tickets provide 10 one-way rides per sheet. There is no expiration date. Tickets are not sold in any other denomination and cannot be purchased from the driver.</p>
+
+            <div class="h3-style">31-Day Pass Information</div>
+            <p>Passes are non-transferable and expire 1-year from print date. Allows unlimited travel in any direction on Local Fixed Route and Express buses. LYNX passes also allow travel on Local Routes. Passes are good for 31 consecutive days beginning on the first day of use. Paper passes will be time stamped. Passes also available on Clipper cards.</p>
+        </div>
+    </div>
+</div>
+
+
+    </main>
+    <div b-17d0hja477 class="row pl-lg-5 pl-sm-3 pr-0 " style="background-color: #555555;
+        min-height: 200px;
+        color: white;
+        margin: 0px auto;
+        padding: 10px;">
+        <div b-17d0hja477 class="col-lg">
+            <div b-17d0hja477 class="footHead">Customer Care</div>
+            <div b-17d0hja477 class="h4-style text-white">Route Information</div>
+            <p b-17d0hja477>(510) 724-7993</p>
+
+            <p b-17d0hja477><strong b-17d0hja477>TTY: 711 </strong><br b-17d0hja477 /></p>
+            <p b-17d0hja477><a style="color:white;" href="/Home/Comment">Customer Comment Form</a></p>
+            <p b-17d0hja477><a style="color:white;" href="/Home/Contact">Contact Us</a></p>
+        </div>
+        <div b-17d0hja477 class="col-lg">
+            <div b-17d0hja477 class="footHead">Stay Connected</div>
+            <p b-17d0hja477>
+                <a b-17d0hja477 href="https://www.facebook.com/wccta" target="_blank" style="color:white;" aria-label="Facebook opens new window">Facebook</a>
+            </p>
+            <p b-17d0hja477>
+                <a b-17d0hja477 href="https://www.linkedin.com/company/westcat" style="color:white;" target="_blank" aria-label="LinkedIn opens new window">Linked In</a>
+            </p>
+            <p b-17d0hja477>
+                <a b-17d0hja477 href="https://twitter.com/wccta" style="color:white;" target="_blank" aria-label="X opens new window">X</a>
+            </p>
+
+            <p b-17d0hja477>
+                <a b-17d0hja477 href="https://www.instagram.com/officialwestcat/?hl=en" style="color:white;" target="_blank" aria-label="Instagram opens new window">Instagram</a>
+            </p>
+
+            <p b-17d0hja477>
+                <a b-17d0hja477 href="https://www.tiktok.com/&#64;officialwestcat" style="color:white;" target="_blank" aria-label="TikTok opens new window">TikTok</a>
+            </p>
+
+            <p b-17d0hja477><a b-17d0hja477 href="/Home/SocialMedia" style="color:white;">Social Media Policy</a></p>
+        </div>
+        <div b-17d0hja477 class="col-lg">
+            <div b-17d0hja477 class="footHead">Business Center</div>
+            <p b-17d0hja477><a style="color:white;" href="/Home/BusProcurement">Procurement</a></p>
+            <p b-17d0hja477><a style="color:white;" href="/Home/BusDataRequest">Data Requests</a></p>
+            <p b-17d0hja477><a style="color:white;" href="/Home/BusCivilRights">Civil Rights and Title VI</a></p>
+            <p b-17d0hja477><a style="color:white;" href="/Home/BusDBESBE">DBE and SBE Programs</a></p>
+            <p b-17d0hja477><a style="color:white;" href="/Home/BusFinancial">Financial Statement and Audits</a></p>
+            <p b-17d0hja477><a style="color:white;" href="/Home/BusTransit">Transit Plans</a></p>
+            <p b-17d0hja477><a style="color:white;" href="/Home/BusAdvert">Advertising on Buses</a></p>
+
+        </div>
+        <div b-17d0hja477 class="col-lg">
+            <div b-17d0hja477 class="footHead">Inside WestCAT</div>
+            <p b-17d0hja477><a style="color:white;" href="/Home/InsEmployment">Employment</a></p>
+            <p b-17d0hja477><a style="color:white;" href="/Home/InsAbout">About Us</a></p>
+            <p b-17d0hja477><a style="color:white;" href="/Home/InsBoard">Board of Directors</a></p>
+            <p b-17d0hja477><a style="color:white;" href="/Home/InsCommittees">Committees</a></p>
+            <p b-17d0hja477><a style="color:white;" href="/Home/InsMedia">Media Center</a></p>
+        </div>
+
+        <div b-17d0hja477 class="col-lg pr-2" style="border-left:1px solid white;">
+
+            <div b-17d0hja477 class="footHead">WestCAT Administration</div>
+
+            <p b-17d0hja477>601 Walter Ave., Pinole, CA 94564</p>
+            <p b-17d0hja477>
+                <strong b-17d0hja477>Office Hours</strong><br b-17d0hja477 />Monday - Thursday<br b-17d0hja477 /> 9:00 am to 4:00 pm. <br b-17d0hja477 />
+                Closed Friday, Saturday, Sunday, Holidays
+            </p>
+            <footer b-17d0hja477 class="align-bottom">&copy; 2026 - WestCAT &#0149; <a b-17d0hja477 href="/Home/PrivacyPolicy" style="color:white;">Privacy Policy</a></footer>
+
+        </div>
+
+    </div>
+
+
+    <script src="/lib/jquery/dist/jquery.min.js"></script>
+    <script src="/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo"></script>
+
+
+    
+
+    <script type="text/javascript">
+            function googleTranslateElementInit() {
+                new google.translate.TranslateElement({ pageLanguage: 'en', layout: google.translate.TranslateElement.InlineLayout.SIMPLE }, 'google_translate_element');
+            }
+
+            //switch top banner
+            $(function () {
+
+                var index = 1;
+                var rindex = 1;
+                var timer = setInterval(switchBanner, 5000);
+                var items = [
+
+                    { image: "2023-take-10", link: "https://511contracosta.org/transit/lynx-take-10" },
+                    { image: "2026-Top-banner-Travel-Trainer", link: "/home/TravelTraining" },
+
+                    { image: "2025-Top-banner-transit", link: "https://westcat.org/Home/TransitApp" },
+                    { image: "2024-top-clipper", link: "https://www.clipperstartcard.com/s/" }
+
+                ];
+
+                var link;
+                var ext;
+
+                //add tag to google translate pixel img for WCAG compliance
+                const word = "cleardot";
+                const matchingImages = Array.from(document.querySelectorAll("img")).filter(img =>
+                    img.src.includes(word)
+                );
+                // Add role="none" to each matching image
+                matchingImages.forEach(img => {
+                    img.setAttribute("role", "none");
+                });
+
+                //switch on load
+                switchBanner();
+
+                function switchBanner() {
+                    //var ext = $(".promo").css("background-image").substring($(".promo").css("background-image").length - 9, $(".promo").css("background-image").length - 2);
+                    if (window.innerWidth <= 700) {
+                        ext = "-sm.png";
+                    } else if (window.innerWidth <= 1300) {
+                        ext = "-md.png";
+                    } else {
+                        ext = "-lg.png";
+                    }
+
+                    $(".promo").css("background-image", "url('/Images/" + items[index].image + ext + "')");
+                    link = items[index].link;
+                    $("#promo").click(function () {
+                        location.href = link;
+                    });
+                    rindex = index;
+                    index < items.length - 1 ? ++index : index = 0;
+                }
+                function switchBannerLeft() {
+
+                    if (window.innerWidth <= 700) {
+                        ext = "-sm.png";
+                    } else if (window.innerWidth <= 1300) {
+                        ext = "-md.png";
+                    } else {
+                        ext = "-lg.png";
+                    }
+
+                    index = --rindex;
+                    index = index < 0 ? 0 : index;
+                    $(".promo").css("background-image", "url('/Images/" + items[index].image + ext + "')");
+                    link = items[index].link;
+                    $("#promo").click(function () {
+                        location.href = link;
+                    });
+
+                    //index < items.length - 1 ? ++index : index = 0;
+                }
+
+                $("#bannerRnav").click(function () {
+                    switchBanner();
+                });
+
+                $("#bannerLnav").click(function () {
+                    switchBannerLeft();
+                });
+
+
+            })
+
+
+
+    </script>
+
+    <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <script>
+            //add tag to google translate pixel img for WCAG compliance
+            function updateImages() {
+                const word = "cleardot";
+                Array.from(document.querySelectorAll("img")).filter(img =>
+                    img.src.includes(word)
+                ).forEach(img => {
+                    img.setAttribute("role", "none");
+                });
+            }
+
+            // Set up a MutationObserver to monitor dynamically added elements
+            const observer = new MutationObserver((mutations) => {
+                mutations.forEach(mutation => {
+                    if (mutation.addedNodes) {
+                        updateImages(); // Check and update images whenever nodes are added
+                    }
+                });
+            });
+
+            // Start observing the document body for child elements being added
+            observer.observe(document.body, { childList: true, subtree: true });
+
+            // Run the function initially for any existing images
+            updateImages
+    </script>
+</body>
+</html>

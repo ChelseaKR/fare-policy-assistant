@@ -1,0 +1,8 @@
+doc_id: mst-fares
+url: https://mst.org/fares/
+final_url: https://mst.org/fares/
+fetch_date: '2026-12-07'
+http_status: 200
+format: html
+sha256: 707a483f0a41195ed0461e2222b6cf776582a198002036dfea00e8f718d94e5e
+bytes: 148162

@@ -1,0 +1,8 @@
+doc_id: sbmtd-farechange
+url: https://sbmtd.gov/farechange/
+final_url: https://sbmtd.gov/farechange/
+fetch_date: '2026-12-07'
+http_status: 200
+format: html
+sha256: 4deee4522a971efbcae1c4b2caefd044f9910748fd9fdabe872c94dd920bb864
+bytes: 185014

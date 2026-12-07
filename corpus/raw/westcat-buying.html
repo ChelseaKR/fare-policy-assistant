@@ -5,248 +5,146 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Buying and Ordering Passes</title>
     
-    <link rel="stylesheet" href="/Content/bootstrap.min.css" />
-    <link rel="stylesheet" href="/Content/westCat.css" />
+    <link rel="stylesheet" href="/lib/bootstrap/dist/css/bootstrap.css" />
+    <link rel="stylesheet" href="/css/site.css" />
     <link rel="stylesheet" href="https://use.typekit.net/whb7phd.css" />
-    <script src="/Scripts/modernizr-2.8.3.js"></script>
 
 
     <script async src='https://docaccess.com/docbox.js'></script>
-    <link rel="shortcut icon" href="/Content/Images/wc-favicon.ico" type="image/x-icon">
-    <link rel="icon" href="/Content/Images/wc-favicon.ico" type="image/x-icon">
+    <link rel="shortcut icon" href="/Images/wc-favicon.ico" type="image/x-icon">
+    <link rel="icon" href="/Images/wc-favicon.ico" type="image/x-icon">
     <meta name="description" content="WestCAT is a public transportation service in western Contra Costa County.The Western Contra Costa County Transit was established in August 1977 as a Joint Exercise of Powers Agreement between Contra Costa County and the cities of Hercules and Pinole.">
     <meta name="robots" content="index, follow" />
 
     <!-- Global site tag (gtag.js) - Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=UA-150206025-1"></script>
     <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
+            window.dataLayer = window.dataLayer || [];
+            function gtag() { dataLayer.push(arguments); }
+            gtag('js', new Date());
 
-        gtag('config', 'UA-150206025-1');
+            gtag('config', 'UA-150206025-1');
     </script>
+    <style>
 
-    <style type="text/css">
-        @media only screen and (max-width:991px) {
-            .navbar-text {
-                display: none;
+            @media only screen and (max-width:991px) {
+                .navbar-text {
+                    display: none;
+                }
+
+                #menu {
+                    margin: 0px !important;
+                }
+                /*#promo {
+                            position: relative;
+                            top: -150px;
+                        }
+
+                        #logo {
+                            position: relative;
+                            top: 150px;
+                        }*/
             }
-
-            #menu {
-                margin: 0px !important;
-            }
-            /*#promo {
-                position: relative;
-                top: -150px;
-            }
-
-            #logo {
-                position: relative;
-                top: 150px;
-            }*/
-        }
-
-        .nav-link {
-            color: #000 !important;
-        }
-
-        .social-link {
-            max-height: 28px;
-        }
-
-        .navbar-toggler {
-            position: relative;
-        }
-
-        .logo {
-            min-height: 65px;
-            border-radius: 5px 5px;
-            background-image: url("/Content/Images/logo-westcat-white.png");
-            background-position-x: left;
-            background-repeat: no-repeat;
-            background-size: contain;
-            background-position-y: bottom;
-            margin-top: 20px;
-            margin-bottom: 25px;
-            cursor: pointer;
-        }
-
-        .promo {
-            min-height: 125px;
-            border-radius: 5px 5px;
-            background-image: url("/Content/Images/2026-Top-banner-pass2class-lg.png");
-            background-position-x: center;
-            background-repeat: no-repeat;
-            background-size: cover;
-            margin-top: 20px;
-            margin-bottom: 25px;
-            cursor: pointer;
-        }
-
-        .promoB {
-            min-height: 125px;
-            border-radius: 5px 5px;
-            background-image: url("/Content/Images/2026-Top-banner-pass2class-lg.png");
-            background-position-x: center;
-            background-repeat: no-repeat;
-            background-size: cover;
-            margin-top: 20px;
-            margin-bottom: 25px;
-            cursor: pointer;
-        }
-
-        @media only screen and (max-width:1300px) {
-            .promo {
-                background-image: url("/Content/Images/2026-Top-banner-pass2class-md.png");
-            }
-        }
-
-        @media only screen and (max-width:700px) {
-            .promo {
-                background-image: url("/Content/Images/2026-Top-banner-pass2class-sm.png");
-            }
-
-            .logo {
-                background-position-x: center;
-                text-align: center;
-                margin-top: 10px;
-            }
-
-            .SideNavBlock {
-                display: none;
-            }
-        }
-
-
-
-        .navbar-text {
-            color: black !important;
-        }
-
-        #bannerLnav {
-            position: absolute;
-            top: 30%;
-            font-size: xx-large;
-        }
-
-        #bannerRnav {
-            position: absolute;
-            font-size: xx-large;
-            top: 30%;
-            right: 12px;
-        }
-
-        .sr-only {
-            position: absolute;
-            width: 1px;
-            height: 1px;
-            padding: 0;
-            margin: -1px;
-            overflow: hidden;
-            clip: rect(0, 0, 0, 0);
-            white-space: nowrap;
-            border: 0;
-        }
     </style>
+
 </head>
 <body class="mt-0 pt-0">
-    <a href="#main" class="sr-only">Skip to main content</a>
-    <header>
-        <div class="container-fluid" style="background-color:#204782">
-            <div class="row position-relative">
-                <div class="col-xl-3 order-1 order-xl-0 logo" id="logo"><a href="https://westcat.org" class="d-inline-block w-100 h-100" style="text-decoration:none;" aria-label="Home Page"></a></div>
-                <div class="col-xl-9 order-0 order-xl-1 text-center">
-                    <div class="position-relative" style="cursor:pointer">
-                        <div id="bannerLnav" role="button" aria-label="Previous slide" tabindex="0"></div>
-                        <div id="promo" class="promo" tabindex="0"></div>
-                        <div id="bannerRnav" role="button" tabindex="0" aria-label="Next slide"></div>
+    <a b-17d0hja477 href="#main" class="sr-only">Skip to main content</a>
+    <header b-17d0hja477>
+        <div b-17d0hja477 class="container-fluid" style="background-color:#204782">
+            <div b-17d0hja477 class="row position-relative">
+                <div b-17d0hja477 class="col-xl-3 order-1 order-xl-0 logo" id="logo"><a class="d-inline-block w-100 h-100" style="text-decoration:none;" aria-label="Home Page" href="/"></a></div>
+                <div b-17d0hja477 class="col-xl-9 order-0 order-xl-1 text-center">
+                    <div b-17d0hja477 class="position-relative" style="cursor:pointer">
+                        <div b-17d0hja477 id="bannerLnav" role="button" aria-label="Previous slide" tabindex="0"></div>
+                        <div b-17d0hja477 id="promo" class="promo" tabindex="0"></div>
+                        <div b-17d0hja477 id="bannerRnav" role="button" tabindex="0" aria-label="Next slide"></div>
                     </div>
                 </div>
 
             </div>
         </div>
-        <div style="background-color:#90b836;padding:3px;"></div>
-        <div class="container" id="menu">
-            <nav class="navbar navbar-expand-lg navbar-light">
+        <div b-17d0hja477 style="background-color:#90b836;padding:3px;"></div>
+        <div b-17d0hja477 class="container" id="menu">
+            <nav b-17d0hja477 class="navbar navbar-expand-lg navbar-light">
 
-                <button class="navbar-toggler" type="button"
+                <button b-17d0hja477 class="navbar-toggler" type="button"
                         data-bs-toggle="collapse"
                         data-bs-target="#navbarSupportedContent"
                         aria-controls="navbarSupportedContent"
                         aria-expanded="false"
                         aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon text-dark"></span>
+                    <span b-17d0hja477 class="navbar-toggler-icon text-dark"></span>
                 </button>
 
-                <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                    <ul class="navbar-nav mr-auto ml-auto">
-                        <li class="nav-item dropdown">
+                <div b-17d0hja477 class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul b-17d0hja477 class="navbar-nav mr-auto ml-auto">
+                        <li b-17d0hja477 class="nav-item dropdown">
 
-                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            <a b-17d0hja477 class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
                                 OUR SERVICES
                             </a>
 
-                            <div class="dropdown-menu" aria-labelledby="navbarDropdown">
-                                <p>
-                                    <a href="/home/ServLynx" class="dropdown-item">LYNX Bus to San Francisco</a>
-                                    <a href="/home/ServLocalBus" class="dropdown-item">Local Bus</a>
-                                    <a href="/home/ServADAPara" class="dropdown-item">ADA Paratransit</a>
-                                    <a href="/home/ServDial" class="dropdown-item">Senior Dial-a-Ride</a>
-                                    <a href="/home/ServJxExpress" class="dropdown-item">Express Bus to BART</a>
+                            <div b-17d0hja477 class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <p b-17d0hja477>
+                                    <a class="dropdown-item" href="/Home/ServLynx">LYNX Bus to San Francisco</a>
+                                    <a class="dropdown-item" href="/Home/ServLocalBus">Local Bus</a>
+                                    <a class="dropdown-item" href="/Home/ServADAPara">ADA Paratransit</a>
+                                    <a class="dropdown-item" href="/Home/ServDial">Senior Dial-a-Ride</a>
+                                    <a class="dropdown-item" href="/Home/ServJxExpress">Express Bus to BART</a>
 
                                 </p>
                             </div>
 
                         </li>
-                        <li class="navbar-text">|</li>
-                        <li class="nav-item dropdown">
-                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown2" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">ROUTES &#8226; MAPS &#8226; SCHEDULES</a>
+                        <li b-17d0hja477 class="navbar-text">|</li>
+                        <li b-17d0hja477 class="nav-item dropdown">
+                            <a b-17d0hja477 class="nav-link dropdown-toggle" href="#" id="navbarDropdown2" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">ROUTES &#8226; MAPS &#8226; SCHEDULES</a>
 
-                            <div class="dropdown-menu" aria-labelledby="navbarDropdown2">
-                                <div class="container-fluid" style="width:750px;">
-                                    <div class="row">
-                                        <div class="col-sm-4">
-                                            <p><a href="/home/SchedSysMap"><span class="schedDropItemHead">SYSTEM MAP with ALL ROUTES</span></a></p>
-                                            <p><a href="/home/SchedHoliday"><span class="schedDropItemHead">HOLIDAY SCHEDULE</span></a></p>
+                            <div b-17d0hja477 class="dropdown-menu" aria-labelledby="navbarDropdown2">
+                                <div b-17d0hja477 class="container-fluid" style="width:750px;">
+                                    <div b-17d0hja477 class="row">
+                                        <div b-17d0hja477 class="col-sm-4">
+                                            <p b-17d0hja477><a href="/Home/SchedSysMap"><span b-17d0hja477 class="schedDropItemHead">SYSTEM MAP with ALL ROUTES</span></a></p>
+                                            <p b-17d0hja477><a href="/Home/SchedHoliday"><span b-17d0hja477 class="schedDropItemHead">HOLIDAY SCHEDULE</span></a></p>
 
-                                            <p><a href="/Content/Pdf/Feb-2026-schedule.pdf" target="_blank"><span class="schedDropItemHead">PRINTABLE SCHEDULE (PDF)</span></a></p>
+                                            <p b-17d0hja477><a target="_blank" href="/Home/SchedPrintable?pdfPath=~%2FPdf%2F09122026-Schedule.pdf"><span b-17d0hja477 class="schedDropItemHead">PRINTABLE SCHEDULE (PDF)</span></a></p>
                                         </div>
-                                        <div class="col-sm-3 navColumnLine">
-                                            <p class="schedDropItemHead">WEEKDAY ROUTES</p>
-                                            <div class="container">
-                                                <div class="row">
-                                                    <div class="col-lg-6">
-                                                        <a href="/home/ScheduleView?routeId=75" class="dropdown-item">LYNX</a>
-                                                        <a href="/home/ScheduleView?routeId=79" class="dropdown-item">10</a>
-                                                        <a href="/home/ScheduleView?routeId=80" class="dropdown-item">11</a>
-                                                        <a href="/home/ScheduleView?routeId=81" class="dropdown-item">12</a>
-                                                        <a href="/home/ScheduleView?routeId=82" class="dropdown-item">15</a>
-                                                        <a href="/home/ScheduleView?routeId=83" class="dropdown-item">16</a>
+                                        <div b-17d0hja477 class="col-sm-3 navColumnLine">
+                                            <p b-17d0hja477 class="schedDropItemHead">WEEKDAY ROUTES</p>
+                                            <div b-17d0hja477 class="container">
+                                                <div b-17d0hja477 class="row">
+                                                    <div b-17d0hja477 class="col-lg-6">
+                                                        <a class="dropdown-item" href="/Home/ScheduleView?routeId=75">LYNX</a>
+                                                        <a class="dropdown-item" href="/Home/ScheduleView?routeId=79">10</a>
+                                                        <a class="dropdown-item" href="/Home/ScheduleView?routeId=80">11</a>
+                                                        <a class="dropdown-item" href="/Home/ScheduleView?routeId=81">12</a>
+                                                        <a class="dropdown-item" href="/Home/ScheduleView?routeId=82">15</a>
+                                                        <a class="dropdown-item" href="/Home/ScheduleView?routeId=83">16</a>
 
                                                     </div>
-                                                    <div class="col-lg-6">
+                                                    <div b-17d0hja477 class="col-lg-6">
 
-                                                        <a href="/home/ScheduleView?routeId=76" class="dropdown-item">30Z</a>
-                                                        <a href="/home/ScheduleView?routeId=84" class="dropdown-item">C3</a>
-                                                        <a href="/home/ScheduleView?routeId=74" class="dropdown-item">JPX</a>
-                                                        <a href="/home/ScheduleView?routeId=73" class="dropdown-item">JX</a>
-                                                        <a href="/home/ScheduleView?routeId=72" class="dropdown-item">J (JR/JL)</a>
+                                                        <a class="dropdown-item" href="/Home/ScheduleView?routeId=76">30Z</a>
+                                                        <a class="dropdown-item" href="/Home/ScheduleView?routeId=84">C3</a>
+                                                        <a class="dropdown-item" href="/Home/ScheduleView?routeId=74">JPX</a>
+                                                        <a class="dropdown-item" href="/Home/ScheduleView?routeId=73">JX</a>
+                                                        <a class="dropdown-item" href="/Home/ScheduleView?routeId=72">J (JR/JL)</a>
                                                     </div>
                                                 </div>
                                             </div>
                                         </div>
-                                        <div class="col-sm-3 navColumnLine">
-                                            <p class="schedDropItemHead">SATURDAY ROUTES</p>
+                                        <div b-17d0hja477 class="col-sm-3 navColumnLine">
+                                            <p b-17d0hja477 class="schedDropItemHead">SATURDAY ROUTES</p>
 
-                                            <a href="/home/ScheduleView?routeId=86" class="dropdown-item">11</a>
-                                            <a href="/home/ScheduleView?routeId=87" class="dropdown-item">19</a>
-                                            <a href="/home/ScheduleView?routeId=85" class="dropdown-item">J (JR/JL)</a>
+                                            <a class="dropdown-item" href="/Home/ScheduleView?routeId=86">11</a>
+                                            <a class="dropdown-item" href="/Home/ScheduleView?routeId=87">19</a>
+                                            <a class="dropdown-item" href="/Home/ScheduleView?routeId=85">J (JR/JL)</a>
 
                                         </div>
-                                        <div class="col-sm-2 navColumnLine">
-                                            <p class="schedDropItemHead">SUNDAY ROUTES</p>
-                                            <a href="/home/ScheduleView?routeId=85&d=s" class="dropdown-item">J (JR/JL)</a>
+                                        <div b-17d0hja477 class="col-sm-2 navColumnLine">
+                                            <p b-17d0hja477 class="schedDropItemHead">SUNDAY ROUTES</p>
+                                            <a class="dropdown-item" href="/Home/ScheduleView?routeId=85">J (JR/JL)</a>
                                         </div>
                                     </div>
 
@@ -255,86 +153,78 @@
                             </div>
 
                         </li>
-                        <li class="navbar-text">|</li>
-                        <li class="nav-item dropdown">
+                        <li b-17d0hja477 class="nav-item dropdown">
 
-                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown3" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            <a b-17d0hja477 class="nav-link dropdown-toggle" href="#" id="navbarDropdown3" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
                                 FARES &#8226; PASSES &#8226; TRANSFERS
                             </a>
 
-                            <div class="dropdown-menu" aria-labelledby="navbarDropdown3">
-                                <p>
-                                    <a href="/home/FaresAll" class="dropdown-item">All Fares</a>
-                                    <a href="/home/FaresTransfers" class="dropdown-item">Transfers</a>
-                                    <a href="/home/FaresClipper" class="dropdown-item">Clipper Card</a>
-                                    <a href="/home/FaresBuying" class="dropdown-item">Buying &amp; Ordering Passes</a>
-                                    
+                            <div b-17d0hja477 class="dropdown-menu" aria-labelledby="navbarDropdown3">
+                                <p b-17d0hja477>
+                                    <a class="dropdown-item" href="/Home/FaresAll">All Fares</a>
+                                    <a class="dropdown-item" href="/Home/FaresTransfers">Transfers</a>
+                                    <a class="dropdown-item" href="/Home/FaresClipper">Clipper Card</a>
+                                    <a class="dropdown-item" href="/Home/FaresBuying">Buying &amp; Ordering Passes</a>
 
                                 </p>
                             </div>
                         </li>
-                        <li class="navbar-text">|</li>
-                        <li class="nav-item dropdown">
-                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown4" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        <li b-17d0hja477 class="navbar-text">|</li>
+                        <li b-17d0hja477 class="nav-item dropdown">
+                            <a b-17d0hja477 class="nav-link dropdown-toggle" href="#" id="navbarDropdown4" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
                                 RIDER RESOURCES
                             </a>
 
-                            <div class="dropdown-menu" aria-labelledby="navbarDropdown4">
-                                <p>
-                                    <a href="https://www.westcat.org/textalerts" class="dropdown-item">Text Alerts</a>
-                                    <a href="/home/RiderLostFound" class="dropdown-item">Lost &amp; Found</a>
-                                    <a href="/home/RiderBike" class="dropdown-item">Bikes/Scooters on Buses</a>
-                                    <a href="/home/RiderHowTo" class="dropdown-item">How to Ride</a>
-                                    <a href="/home/RiderFAQ" class="dropdown-item">FAQs</a>
-                                    <a href="/home/RiderAcc" class="dropdown-item">Accessibility</a>
-                                    <a href="/home/RiderADA" class="dropdown-item">ADA Reasonable Modification</a>
-                                    <a href="/home/RiderParking" class="dropdown-item">Parking / Park &amp; Ride</a>
-                                    <a href="/home/RiderSafety" class="dropdown-item">Safety</a>
-                                    <a href="/home/TravelTraining" class="dropdown-item">Travel Training</a>
-                                    <a href="/home/RiderServiceAnimals" class="dropdown-item">Service Animals/Pets on Buses</a>
-                                    <a href="/home/BusToSchool" class="dropdown-item">Buses to Schools</a>
+                            <div b-17d0hja477 class="dropdown-menu" aria-labelledby="navbarDropdown4">
+                                <p b-17d0hja477>
+                                    <a class="dropdown-item" href="/Home/TextAlerts">Text Alerts</a>
+                                    <a class="dropdown-item" href="/Home/RiderLostFound">Lost &amp; Found</a>
+                                    <a class="dropdown-item" href="/Home/RiderBike">Bikes/Scooters on Buses</a>
+                                    <a class="dropdown-item" href="/Home/RiderHowTo">How to Ride</a>
+                                    <a class="dropdown-item" href="/Home/RiderFAQ">FAQs</a>
+                                    <a class="dropdown-item" href="/Home/RiderAcc">Accessibility</a>
+                                    <a class="dropdown-item" href="/Home/RiderADA">ADA Reasonable Modification</a>
+                                    <a class="dropdown-item" href="/Home/RiderParking">Parking / Park &amp; Ride</a>
+                                    <a class="dropdown-item" href="/Home/RiderSafety">Safety</a>
+                                    <a class="dropdown-item" href="/Home/TravelTraining">Travel Training</a>
+                                    <a class="dropdown-item" href="/Home/RiderServiceAnimals">Service Animals/Pets on Buses</a>
+                                    <a class="dropdown-item" href="/Home/BusToSchool">Buses to Schools</a>
                                 </p>
                             </div>
 
                         </li>
-                        <li class="navbar-text">|</li>
-                        <li class="nav-item dropdown">
-                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown5" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        <li b-17d0hja477 class="navbar-text">|</li>
+                        <li b-17d0hja477 class="nav-item dropdown">
+                            <a b-17d0hja477 class="nav-link dropdown-toggle" href="#" id="navbarDropdown5" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
                                 CONTACT US
                             </a>
 
-                            <div class="dropdown-menu" aria-labelledby="navbarDropdown5">
-                                <p>
-                                    <a href="https://user.govoutreach.com/westcattransitca/support.php?cmd=shell" class="dropdown-item">Customer Comment Form</a>
-                                    <a href="/home/Contact" class="dropdown-item">Address/Hours/Phone/Fax</a>
+                            <div b-17d0hja477 class="dropdown-menu" aria-labelledby="navbarDropdown5">
+                                <p b-17d0hja477>
+                                    <a b-17d0hja477 href="https://user.govoutreach.com/westcattransitca/support.php?cmd=shell" class="dropdown-item">Customer Comment Form</a>
+                                    <a class="dropdown-item" href="/Home/Contact">Address/Hours/Phone/Fax</a>
                                 </p>
                             </div>
                         </li>
-                        <li class="navbar-text">|</li>
-                        <li class="nav-item">
-                            <div id="google_translate_element" class="pt-2 pl-2"></div>
+                        <li b-17d0hja477 class="navbar-text">|</li>
+                        <li b-17d0hja477 class="nav-item">
+                            <div b-17d0hja477 id="google_translate_element" class="pt-2 pl-2"></div>
                         </li>
-
-
-                        
                     </ul>
 
                 </div>
             </nav>
         </div>
-        <div style="background-color:#2d4f9e;padding:3px;"></div>
+        <div b-17d0hja477 style="background-color:#2d4f9e;padding:3px;"></div>
     </header>
-    <main id="main">
+    <main b-17d0hja477 id="main">
         
-
-
 
 <div class="container-fluid wcBody">
     <div class="row">
 
         <div class="col-md-2">
             <div class="container rounded border SideNavBlock">
-    
     <div class="SideNavItem"><a href="FaresAll">All Fares</a></div>
     <div class="SideNavItem"><a href="FaresTransfers">Transfers</a></div>
     <div class="SideNavItem"><a href="FaresClipper">Clipper Card</a></div>
@@ -348,7 +238,6 @@
         <div class="col-md-10">
             <div class="h5-style">FARES, PASSES, &amp; TRANSFERS</div>
             <h1>Buying & Ordering Passes</h1>
-            
             <h2>THREE WAYS TO BUY WESTCAT PASSES</h2>
 
             <p><strong>1)	ONLINE</strong> (Credit Card Only) – <a class="linkBU" href="https://westcat-online-tickets-and-store.myshopify.com/" target="_blank">Click Here to Purchase Online</a></p>
@@ -379,185 +268,171 @@
 </div>
 
     </main>
-    
-    <div class="row pl-lg-5 pl-sm-3 pr-0 " style="background-color: #555555;
+    <div b-17d0hja477 class="row pl-lg-5 pl-sm-3 pr-0 " style="background-color: #555555;
         min-height: 200px;
         color: white;
         margin: 0px auto;
         padding: 10px;">
-        <div class="col-lg">
-            <div class="footHead">Customer Care</div>
-            <div class="h4-style text-white">Route Information</div>
-            <p>(510) 724-7993</p>
+        <div b-17d0hja477 class="col-lg">
+            <div b-17d0hja477 class="footHead">Customer Care</div>
+            <div b-17d0hja477 class="h4-style text-white">Route Information</div>
+            <p b-17d0hja477>(510) 724-7993</p>
 
-            <p>
-                <strong>TTY: 711 </strong><br />
-
-                
-            </p>
-            
-            <p><a href="/Home/Comment" style="color:white;">Customer Comment Form</a></p>
-            <p><a href="/Home/Contact" style="color:white;">Contact Us</a></p>
-            
+            <p b-17d0hja477><strong b-17d0hja477>TTY: 711 </strong><br b-17d0hja477 /></p>
+            <p b-17d0hja477><a style="color:white;" href="/Home/Comment">Customer Comment Form</a></p>
+            <p b-17d0hja477><a style="color:white;" href="/Home/Contact">Contact Us</a></p>
         </div>
-        <div class="col-lg">
-            <div class="footHead">Stay Connected</div>
-            <p>
-                <a href="https://www.facebook.com/wccta" target="_blank" style="color:white;" aria-label="Facebook opens new window">Facebook</a>
+        <div b-17d0hja477 class="col-lg">
+            <div b-17d0hja477 class="footHead">Stay Connected</div>
+            <p b-17d0hja477>
+                <a b-17d0hja477 href="https://www.facebook.com/wccta" target="_blank" style="color:white;" aria-label="Facebook opens new window">Facebook</a>
             </p>
-            <p>
-                <a href="https://www.linkedin.com/company/westcat" style="color:white;" target="_blank" aria-label="LinkedIn opens new window">Linked In</a>
+            <p b-17d0hja477>
+                <a b-17d0hja477 href="https://www.linkedin.com/company/westcat" style="color:white;" target="_blank" aria-label="LinkedIn opens new window">Linked In</a>
             </p>
-            <p>
-                <a href="https://twitter.com/wccta" style="color:white;" target="_blank" aria-label="X opens new window">X</a>
-            </p>
-
-            <p>
-                <a href="https://www.instagram.com/officialwestcat/?hl=en" style="color:white;" target="_blank" aria-label="Instagram opens new window">Instagram</a>
+            <p b-17d0hja477>
+                <a b-17d0hja477 href="https://twitter.com/wccta" style="color:white;" target="_blank" aria-label="X opens new window">X</a>
             </p>
 
-            <p>
-                <a href="https://www.tiktok.com/&#64;officialwestcat" style="color:white;" target="_blank" aria-label="TikTok opens new window">TikTok</a>
+            <p b-17d0hja477>
+                <a b-17d0hja477 href="https://www.instagram.com/officialwestcat/?hl=en" style="color:white;" target="_blank" aria-label="Instagram opens new window">Instagram</a>
             </p>
 
-            <p><a href="/Home/SocialMedia" style="color:white;">Social Media Policy</a></p>
+            <p b-17d0hja477>
+                <a b-17d0hja477 href="https://www.tiktok.com/&#64;officialwestcat" style="color:white;" target="_blank" aria-label="TikTok opens new window">TikTok</a>
+            </p>
+
+            <p b-17d0hja477><a b-17d0hja477 href="/Home/SocialMedia" style="color:white;">Social Media Policy</a></p>
         </div>
-        <div class="col-lg">
-            <div class="footHead">Business Center</div>
-            <p><a href="/Home/BusProcurement" style="color:white;">Procurement</a></p>
-            <p><a href="/Home/BusDataRequest" style="color:white;">Data Requests</a></p>
-            <p><a href="/Home/BusCivilRights" style="color:white;">Civil Rights and Title VI</a></p>
-            <p><a href="/Home/BusDBESBE" style="color:white;">DBE and SBE Programs</a></p>
-            <p><a href="/Home/BusFinancial" style="color:white;">Financial Statement and Audits</a></p>
-            <p><a href="/Home/BusTransit" style="color:white;">Transit Plans</a></p>
-            <p><a href="/Home/BusAdvert" style="color:white;">Advertising on Buses</a></p>
+        <div b-17d0hja477 class="col-lg">
+            <div b-17d0hja477 class="footHead">Business Center</div>
+            <p b-17d0hja477><a style="color:white;" href="/Home/BusProcurement">Procurement</a></p>
+            <p b-17d0hja477><a style="color:white;" href="/Home/BusDataRequest">Data Requests</a></p>
+            <p b-17d0hja477><a style="color:white;" href="/Home/BusCivilRights">Civil Rights and Title VI</a></p>
+            <p b-17d0hja477><a style="color:white;" href="/Home/BusDBESBE">DBE and SBE Programs</a></p>
+            <p b-17d0hja477><a style="color:white;" href="/Home/BusFinancial">Financial Statement and Audits</a></p>
+            <p b-17d0hja477><a style="color:white;" href="/Home/BusTransit">Transit Plans</a></p>
+            <p b-17d0hja477><a style="color:white;" href="/Home/BusAdvert">Advertising on Buses</a></p>
 
         </div>
-        <div class="col-lg">
-            <div class="footHead">Inside WestCAT</div>
-            <p><a href="/Home/InsEmployment" style="color:white;">Employment</a></p>
-            <p><a href="/Home/InsAbout" style="color:white;">About Us</a></p>
-            <p><a href="/Home/InsBoard" style="color:white;">Board of Directors</a></p>
-            <p><a href="/Home/InsCommittees" style="color:white;">Committees</a></p>
-            <p><a href="/Home/InsMedia" style="color:white;">Media Center</a></p>
+        <div b-17d0hja477 class="col-lg">
+            <div b-17d0hja477 class="footHead">Inside WestCAT</div>
+            <p b-17d0hja477><a style="color:white;" href="/Home/InsEmployment">Employment</a></p>
+            <p b-17d0hja477><a style="color:white;" href="/Home/InsAbout">About Us</a></p>
+            <p b-17d0hja477><a style="color:white;" href="/Home/InsBoard">Board of Directors</a></p>
+            <p b-17d0hja477><a style="color:white;" href="/Home/InsCommittees">Committees</a></p>
+            <p b-17d0hja477><a style="color:white;" href="/Home/InsMedia">Media Center</a></p>
         </div>
 
-        <div class="col-lg pr-2" style="border-left:1px solid white;">
+        <div b-17d0hja477 class="col-lg pr-2" style="border-left:1px solid white;">
 
-            <div class="footHead">WestCAT Administration</div>
+            <div b-17d0hja477 class="footHead">WestCAT Administration</div>
 
-            <p>601 Walter Ave., Pinole, CA 94564</p>
-            <p>
-                <strong>Office Hours</strong><br />Monday - Thursday<br /> 9:00 am to 4:00 pm. <br />
+            <p b-17d0hja477>601 Walter Ave., Pinole, CA 94564</p>
+            <p b-17d0hja477>
+                <strong b-17d0hja477>Office Hours</strong><br b-17d0hja477 />Monday - Thursday<br b-17d0hja477 /> 9:00 am to 4:00 pm. <br b-17d0hja477 />
                 Closed Friday, Saturday, Sunday, Holidays
             </p>
-            <footer class="align-bottom">&copy; 2026 - WestCAT &#0149; <a href="/Home/PrivacyPolicy" style="color:white;">Privacy Policy</a></footer>
+            <footer b-17d0hja477 class="align-bottom">&copy; 2026 - WestCAT &#0149; <a b-17d0hja477 href="/Home/PrivacyPolicy" style="color:white;">Privacy Policy</a></footer>
 
         </div>
 
     </div>
-    
-
-    
-    
 
 
-    
-    <script src="/Scripts/jquery-3.7.1.min.js"></script>
-    <script src="/Scripts/jquery-3.7.1.min.js"></script>
-    <script src="/Scripts/jquery.validate.min.js"></script>
-    <script src="/Scripts/jquery-ui-1.14.1.min.js"></script>
-    <script src="/Scripts/jquery.unobtrusive-ajax.min.js"></script>
-    <script src="/Scripts/bootstrap.bundle.min.js"></script>
+    <script src="/lib/jquery/dist/jquery.min.js"></script>
+    <script src="/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo"></script>
 
 
     
 
     <script type="text/javascript">
-        function googleTranslateElementInit() {
-            new google.translate.TranslateElement({ pageLanguage: 'en', layout: google.translate.TranslateElement.InlineLayout.SIMPLE }, 'google_translate_element');
-        }
-
-        //switch top banner
-        $(function () {
-
-            var index = 1;
-            var rindex = 1;
-            var timer = setInterval(switchBanner, 5000);
-            var items = [
-                { image: "2023-take-10", link: "https://511contracosta.org/transit/lynx-take-10" },
-                { image: "2026-Top-banner-Travel-Trainer", link: "/home/TravelTraining" },
-                { image: "2026-Top-banner-pass2class", link: "/home/PromoPass2Class" },             
-                { image: "2025-Top-banner-transit", link: "https://westcat.org/Home/TransitApp" },
-                { image: "2024-top-clipper", link: "https://www.clipperstartcard.com/s/" }
-
-            ];
-
-            var link;
-            var ext;
-
-            //add tag to google translate pixel img for WCAG compliance
-            const word = "cleardot";
-            const matchingImages = Array.from(document.querySelectorAll("img")).filter(img =>
-                img.src.includes(word)
-            );
-            // Add role="none" to each matching image
-            matchingImages.forEach(img => {
-                img.setAttribute("role", "none");
-            });
-
-            //switch on load
-            switchBanner();
-
-            function switchBanner() {
-                //var ext = $(".promo").css("background-image").substring($(".promo").css("background-image").length - 9, $(".promo").css("background-image").length - 2);
-                if (window.innerWidth <= 700) {
-                    ext = "-sm.png";
-                } else if (window.innerWidth <= 1300) {
-                    ext = "-md.png";
-                } else {
-                    ext = "-lg.png";
-                }
-
-                $(".promo").css("background-image", "url('/Content/Images/" + items[index].image + ext + "')");
-                link = items[index].link;
-                $("#promo").click(function () {
-                    location.href = link;
-                });
-                rindex = index;
-                index < items.length - 1 ? ++index : index = 0;
-            }
-            function switchBannerLeft() {
-
-                if (window.innerWidth <= 700) {
-                    ext = "-sm.png";
-                } else if (window.innerWidth <= 1300) {
-                    ext = "-md.png";
-                } else {
-                    ext = "-lg.png";
-                }
-
-                index = --rindex;
-                index = index < 0 ? 0 : index;
-                $(".promo").css("background-image", "url('/Content/Images/" + items[index].image + ext + "')");
-                link = items[index].link;
-                $("#promo").click(function () {
-                    location.href = link;
-                });
-
-                //index < items.length - 1 ? ++index : index = 0;
+            function googleTranslateElementInit() {
+                new google.translate.TranslateElement({ pageLanguage: 'en', layout: google.translate.TranslateElement.InlineLayout.SIMPLE }, 'google_translate_element');
             }
 
-            $("#bannerRnav").click(function () {
+            //switch top banner
+            $(function () {
+
+                var index = 1;
+                var rindex = 1;
+                var timer = setInterval(switchBanner, 5000);
+                var items = [
+
+                    { image: "2023-take-10", link: "https://511contracosta.org/transit/lynx-take-10" },
+                    { image: "2026-Top-banner-Travel-Trainer", link: "/home/TravelTraining" },
+
+                    { image: "2025-Top-banner-transit", link: "https://westcat.org/Home/TransitApp" },
+                    { image: "2024-top-clipper", link: "https://www.clipperstartcard.com/s/" }
+
+                ];
+
+                var link;
+                var ext;
+
+                //add tag to google translate pixel img for WCAG compliance
+                const word = "cleardot";
+                const matchingImages = Array.from(document.querySelectorAll("img")).filter(img =>
+                    img.src.includes(word)
+                );
+                // Add role="none" to each matching image
+                matchingImages.forEach(img => {
+                    img.setAttribute("role", "none");
+                });
+
+                //switch on load
                 switchBanner();
-            });
 
-            $("#bannerLnav").click(function () {
-                switchBannerLeft();
-            });
+                function switchBanner() {
+                    //var ext = $(".promo").css("background-image").substring($(".promo").css("background-image").length - 9, $(".promo").css("background-image").length - 2);
+                    if (window.innerWidth <= 700) {
+                        ext = "-sm.png";
+                    } else if (window.innerWidth <= 1300) {
+                        ext = "-md.png";
+                    } else {
+                        ext = "-lg.png";
+                    }
+
+                    $(".promo").css("background-image", "url('/Images/" + items[index].image + ext + "')");
+                    link = items[index].link;
+                    $("#promo").click(function () {
+                        location.href = link;
+                    });
+                    rindex = index;
+                    index < items.length - 1 ? ++index : index = 0;
+                }
+                function switchBannerLeft() {
+
+                    if (window.innerWidth <= 700) {
+                        ext = "-sm.png";
+                    } else if (window.innerWidth <= 1300) {
+                        ext = "-md.png";
+                    } else {
+                        ext = "-lg.png";
+                    }
+
+                    index = --rindex;
+                    index = index < 0 ? 0 : index;
+                    $(".promo").css("background-image", "url('/Images/" + items[index].image + ext + "')");
+                    link = items[index].link;
+                    $("#promo").click(function () {
+                        location.href = link;
+                    });
+
+                    //index < items.length - 1 ? ++index : index = 0;
+                }
+
+                $("#bannerRnav").click(function () {
+                    switchBanner();
+                });
+
+                $("#bannerLnav").click(function () {
+                    switchBannerLeft();
+                });
 
 
-        })
+            })
 
 
 
@@ -565,30 +440,30 @@
 
     <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
     <script>
-        //add tag to google translate pixel img for WCAG compliance
-        function updateImages() {
-            const word = "cleardot";
-            Array.from(document.querySelectorAll("img")).filter(img =>
-                img.src.includes(word)
-            ).forEach(img => {
-                img.setAttribute("role", "none");
+            //add tag to google translate pixel img for WCAG compliance
+            function updateImages() {
+                const word = "cleardot";
+                Array.from(document.querySelectorAll("img")).filter(img =>
+                    img.src.includes(word)
+                ).forEach(img => {
+                    img.setAttribute("role", "none");
+                });
+            }
+
+            // Set up a MutationObserver to monitor dynamically added elements
+            const observer = new MutationObserver((mutations) => {
+                mutations.forEach(mutation => {
+                    if (mutation.addedNodes) {
+                        updateImages(); // Check and update images whenever nodes are added
+                    }
+                });
             });
-        }
 
-        // Set up a MutationObserver to monitor dynamically added elements
-        const observer = new MutationObserver((mutations) => {
-            mutations.forEach(mutation => {
-                if (mutation.addedNodes) {
-                    updateImages(); // Check and update images whenever nodes are added
-                }
-            });
-        });
+            // Start observing the document body for child elements being added
+            observer.observe(document.body, { childList: true, subtree: true });
 
-        // Start observing the document body for child elements being added
-        observer.observe(document.body, { childList: true, subtree: true });
-
-        // Run the function initially for any existing images
-        updateImages
+            // Run the function initially for any existing images
+            updateImages
     </script>
 </body>
 </html>

@@ -1,0 +1,8 @@
+doc_id: yolobus-fares
+url: https://yolobus.com/fares/
+final_url: https://yolobus.com/fares/
+fetch_date: '2026-12-07'
+http_status: 200
+format: html
+sha256: 639a3ccfd6f3e04b9e93076ea9f141adfe79384d1ebb52198e1f1699703ea7c6
+bytes: 92176

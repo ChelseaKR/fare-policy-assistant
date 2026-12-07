@@ -1,8 +1,8 @@
 doc_id: etran-senior-pass
 url: https://www.sacrt.com/egsenior/
 final_url: https://www.sacrt.com/egsenior/
-fetch_date: '2026-08-13'
+fetch_date: '2026-12-07'
 http_status: 200
 format: html
-sha256: 2dbd624a2e44ed81452ef4230c744dd1da2f5762524ab5a0780244f7d08b286c
-bytes: 157701
+sha256: d851d7f68fbf1d75f5c9a7c075caa49a4414df2f64c2ccf64eff821aff650211
+bytes: 163713

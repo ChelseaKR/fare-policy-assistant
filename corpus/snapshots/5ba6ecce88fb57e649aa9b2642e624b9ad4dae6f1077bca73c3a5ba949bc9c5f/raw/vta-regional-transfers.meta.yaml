@@ -1,0 +1,8 @@
+doc_id: vta-regional-transfers
+url: https://www.vta.org/go/fares/regional-transfers
+final_url: https://www.vta.org/go/fares/regional-transfers
+fetch_date: '2026-12-07'
+http_status: 200
+format: html
+sha256: a44add5c89c6c02d6f751f038d2a15d208555a195bdefc1e9ed33bd2ce405c81
+bytes: 71350

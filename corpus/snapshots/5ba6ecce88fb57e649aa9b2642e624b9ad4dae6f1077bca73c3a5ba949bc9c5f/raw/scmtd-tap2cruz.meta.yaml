@@ -1,0 +1,8 @@
+doc_id: scmtd-tap2cruz
+url: https://scmetro.org/tap2cruz/
+final_url: https://scmetro.org/tap2cruz/
+fetch_date: '2026-12-07'
+http_status: 200
+format: html
+sha256: 14fd355a3d880b15a8caa6f1b397b08daf294ce86345286265f11e26f3b1d3e8
+bytes: 88593

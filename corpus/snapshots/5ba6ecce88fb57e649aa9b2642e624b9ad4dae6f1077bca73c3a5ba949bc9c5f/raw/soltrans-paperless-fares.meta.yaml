@@ -1,0 +1,8 @@
+doc_id: soltrans-paperless-fares
+url: https://www.soltrans.org/news/service-alert-paper-pass-elimination
+final_url: https://www.soltrans.org/news/service-alert-paper-pass-elimination
+fetch_date: '2026-12-07'
+http_status: 200
+format: html
+sha256: fec3a29a8407c7e0b0ebf2efae5f68d66dac695234564a87c2f8edcae66f27ec
+bytes: 38428

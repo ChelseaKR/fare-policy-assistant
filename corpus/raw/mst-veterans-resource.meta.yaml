@@ -1,8 +1,8 @@
 doc_id: mst-veterans-resource
 url: https://mst.org/mobility/veterans-resource/
 final_url: https://mst.org/mobility/veterans-resource/
-fetch_date: '2026-06-12'
+fetch_date: '2026-12-07'
 http_status: 200
 format: html
-sha256: 69144906e9e5ce4cfb5761b37ec20cb0bbf3dab61f1ba09d6208dcbbf7a3857a
-bytes: 115584
+sha256: 95273f6cbb2c85fe14ae11998772237f3d1061c801ec32503946b38a0b87fc32
+bytes: 122557

@@ -1,0 +1,8 @@
+doc_id: samtrans-fare-types
+url: https://www.samtrans.com/fares/fare-types
+final_url: https://www.samtrans.com/fares/fare-types
+fetch_date: '2026-12-07'
+http_status: 200
+format: html
+sha256: 48bf4a955ef0ffee7f3fc6e488bd9e924b332429f4125f048fbc2006e5c97f22
+bytes: 106327

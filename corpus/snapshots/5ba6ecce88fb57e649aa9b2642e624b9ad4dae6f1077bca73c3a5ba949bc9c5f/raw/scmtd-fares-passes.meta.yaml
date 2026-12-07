@@ -1,0 +1,8 @@
+doc_id: scmtd-fares-passes
+url: https://scmetro.org/rider-info/fares-passes/
+final_url: https://scmetro.org/rider-info/fares-passes/
+fetch_date: '2026-12-07'
+http_status: 200
+format: html
+sha256: 6baaca8bca534934177f11a9b3947379faf522e207b23eb2bb5b7b0794415381
+bytes: 147685

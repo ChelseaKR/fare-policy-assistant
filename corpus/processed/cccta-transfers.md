@@ -1,5 +1,5 @@
 # Transfers — CCCTA
-Source: https://countyconnection.com/fares/transfers/ (fetched 2026-08-14)
+Source: https://countyconnection.com/fares/transfers/ (fetched 2026-12-07)
 
 ## Bus-to-Bus Transfer
 

@@ -1,0 +1,8 @@
+doc_id: sacrt-fares
+url: https://www.sacrt.com/fares/
+final_url: https://www.sacrt.com/fares/
+fetch_date: '2026-12-07'
+http_status: 200
+format: html
+sha256: ef48b26f6eb6b78bbe92d64b24a623ae9d2e9ae30486382c91f451cf5e89f7fc
+bytes: 285461

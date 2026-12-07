@@ -1,5 +1,5 @@
 # VineGo Paratransit Service — VINE
-Source: https://vinetransit.com/vine-go/ (fetched 2026-08-14)
+Source: https://vinetransit.com/vine-go/ (fetched 2026-12-07)
 
 ## (page top)
 
@@ -16,25 +16,26 @@ Schedule a ride
 Track a ride (My Transit Manager)
 VineGo hours
 VineGo fares
+Americans with Disabilities Act
 Reasonable accommodation
 Comments & complaints
 ADA visitors to Napa Valley
 What happens if I live outside the service area
-Do I qualify for VineGo? Eligibility is on a case-by-case basis. According to ADA (Americans with Disabilities Act) regulations, only people with physical and/or cognitive limitations that prevent them from riding the Vine bus can qualify for VineGo. Users who do not qualify for ADA paratransit are still eligible to receive travel training to learn how to navigate the Vine fixed-route system at no cost. If you are interested in receiving travel training, please call (707) 259-8635 or reach out to [email protected] .
+Do I qualify for VineGo? Eligibility is on a case-by-case basis. According to ADA (Americans with Disabilities Act) regulations, only people with physical and/or cognitive limitations that prevent them from riding the Vine bus can qualify for VineGo. Users who do not qualify for ADA paratransit are still eligible to receive travel training to learn how to navigate the Vine fixed-route system at no cost. If you are interested in receiving travel training, please call (707) 259-8635 or reach out to dcypress@nvta.ca.gov .
 How can I apply?
 To apply to use paratransit, you must complete a two-part process:
 First, complete the VineGo Paratransit Application. Click below to access the VineGo Applications in your preferred language.
 English VineGo Application (Click to download fillable PDF)
 Spanish VineGo Application (Click to download fillable PDF)
 Tagalog VineGo Application (Click to download fillable PDF)
-Then, e-mail the completed application to [email protected] . Include a headshot/face photo as an attachment to your e-mail.
+Then, e-mail the completed application to vinego@nvta.ca.gov . Include a headshot/face photo as an attachment to your e-mail.
 Alternatively, if you prefer, you can print and mail your completed application to:
 Paratransit Eligibility Office 625 Burnell Street Napa, CA 94559
 Instructions for completing a fillable PDF:
 Click one of the links above to access the paratransit application in your preferred language.
 Click on each individual field to enter your response.
 When finished, click the download button in the upper right hand corner of the document. (see image below)
-E-mail your completed application to [email protected] . Include a headshot/face photo.
+E-mail your completed application to vinego@nvta.ca.gov . Include a headshot/face photo.
 Need help with the application process? Call NVTA at (707) 259-8635 or the Paratransit Eligibility Desk at (707) 253-4649.
 All assessments, including renewals, will be made by phone appointment. For more information or to schedule your appointment, please contact the VineGo Paratransit Eligibility desk at (707) 253-4649.
 ADA eligibility interviews are conducted entirely over the phone by MV Transportation in Santa Rosa.
@@ -77,11 +78,14 @@ X = If the city of your residence has public transportation that offers door-to-
 VineGo Discount Pass Eligible members of VineGo may purchase discount passes at the Soscol Gateway Transit Center or online. The purchase price of a discount pass is $20 for a $24 value.
 Reasonable accommodation
 Public transit passengers with disabilities may request reasonable modifications be made to accommodate their use of public transit. Requests should be made in written form and submitted to the Manager of Public Transit at 625 Burnell St., Napa, CA 94559.
+Americans with Disabilities Act (ADA)
+The Americans with Disabilities Act of 1990 (ADA) prohibits discrimination and ensures equal opportunity and access for persons with disabilities. Vine Transit provides accessible transportation options and VineGo for people with disabilities who cannot access or use the regular fixed route bus system.
+ADA Coordinator Rebecca Schenck 707-259-8636 rschenck@nvta.ca.gov
 Comments and complaints
 Comments and complaints from the public may be received electronically through our customer service portal.
 Click here to submit a comment or complaint to NVTA staff. Additionally, prepaid comment cards are available in English and Spanish on Vine vehicles.
 When complaints are received, NVTA staff and/or contractor will acknowledge receipt of the complaint within 24 hours from the time it is received. All complaints should be investigated and resolved within 5 business days. Complaining party shall be notified of the agency’s resolution of the complaint within 5 business days. NVTA’s contractor shall maintain documentation of all complaints received and their resolution and provide monthly written summaries to be included in the contractor’s monthly invoice to NVTA.
 ADA visitors to Napa County
-ADA-eligible visitors from outside of Napa County may also use the VineGo paratransit service. ADA visitors can contact their local paratransit service and ask to send their ADA service information to VineGo by e-mail at [email protected] or by fax at (707) 259-8638. Alternatively, VineGo staff can request this on your behalf, just send us an e-mail with your name & local paratransit ID number and we will let you know once you are in our system and ready to book rides. Once VineGo has your information in our database, visitors can use VineGo with a courtesy period of 30 days of service during any 365-day period beginning with the visitors’ first use of VineGo. If the ADA visitor needs more time than 30 days, they must be formally relocated into the VineGo service area and provide their permanent Napa address.
+ADA-eligible visitors from outside of Napa County may also use the VineGo paratransit service. ADA visitors can contact their local paratransit service and ask to send their ADA service information to VineGo by e-mail at vinego@nvta.ca.gov or by fax at (707) 259-8638. Alternatively, VineGo staff can request this on your behalf, just send us an e-mail with your name & local paratransit ID number and we will let you know once you are in our system and ready to book rides. Once VineGo has your information in our database, visitors can use VineGo with a courtesy period of 30 days of service during any 365-day period beginning with the visitors’ first use of VineGo. If the ADA visitor needs more time than 30 days, they must be formally relocated into the VineGo service area and provide their permanent Napa address.
 What happens if I live outside the service area?
 People who live outside of the paratransit service area can still apply for ADA paratransit eligibility. Although VineGo paratransit does not serve areas more than 3/4 mile from the Vine fixed-route service, if a paratransit eligible person who lives outside the service area can, for example, catch a ride with a neighbor or otherwise navigate to a point inside the service area, the individual may use the VineGo paratransit service.

@@ -1,8 +1,8 @@
 doc_id: samtrans-clipper
 url: https://www.samtrans.com/fares/clipper
 final_url: https://www.samtrans.com/fares/clipper
-fetch_date: '2026-08-14'
+fetch_date: '2026-12-07'
 http_status: 200
 format: html
-sha256: c48ddf7652acaa7501f133759d235f80be15446b3feafed26676584438d2d64e
-bytes: 130044
+sha256: 079910a9986aea7793acacb8ed7db3f103ebd929d30bed1a786d42848f815f1f
+bytes: 129903
